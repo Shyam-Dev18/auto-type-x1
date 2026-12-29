@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.shyam.autotypex1.app-mergeReleaseResources-37:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "/home/shyam/AndroidStudioProjects/auto-type-x1/app/src/main/res/values-night/themes.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "3",
+                        "endColumns": "12",
+                        "endOffsets": "182"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "109",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "275"
+                    }
+                },
+                {
+                    "source": "/home/shyam/AndroidStudioProjects/auto-type-x1/app/src/main/res/values-night/colors.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "53",
+                        "endOffsets": "65"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "53",
+                        "endOffsets": "104"
+                    }
+                }
+            ]
+        }
+    ]
+}

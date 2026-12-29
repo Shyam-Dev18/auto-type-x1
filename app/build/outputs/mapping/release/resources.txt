@@ -1,0 +1,3647 @@
+Marking id:consume_window_insets_tag:2131034164 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:connection_status_connecting_to:2131296327 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:connection_status_connected_to:2131296325 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:hid_unsupported_title:2131296356 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:hid_initialization_failed_title:2131296353 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:connection_status_not_connected:2131296328 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_launcher_background:2130968606 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_launcher_foreground:2130968607 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_app_logo:2131296312 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:app_title_header:2131296303 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:app_subtitle:2131296302 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_add_device_title:2131296358 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_add_device_subtitle:2131296357 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_add:2130968585 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_scripts_loading:2131296361 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_scripts_subtitle:2131296362 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_scripts_title:2131296363 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_code:2130968596 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_bluetooth_off:2131296497 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:recent_status_tap_to_connect:2131296459 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:recent_status_connecting:2131296458 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:recent_status_connected:2131296457 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permissions_title:2131296453 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permissions_subtitle:2131296452 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permissions_section_bluetooth:2131296450 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permissions_section_notifications:2131296451 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_open_app_settings:2131296273 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_grant_permissions:2131296270 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:view_tree_navigation_event_dispatcher_owner:2131034230 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:androidx_startup:2131296300 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:hide_graphics_layer_in_inspector_tag:2131034172 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:androidx_compose_ui_view_composition_context:2131034155 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:dialog_switch_device_message:2131296347 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:dialog_delete_device_message:2131296341 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:tag_system_bar_state_monitor:2131034210 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_status_starting:2131296525 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_progress:2131296514 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_status_paused_link_lost:2131296524 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_status_paused:2131296523 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_preparing:2131296502 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_ready:2131296503 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_pairing:2131296501 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_connecting:2131296499 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_connected:2131296498 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:status_disconnecting:2131296500 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:hid_unsupported_notification:2131296355 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:hid_initialization_failed_notification:2131296352 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_notification_keyboard:2130968610 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:app_name:2131296301 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_keyboard:2130968605 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_disconnect:2131296269 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_link_off:2130968609 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_resume:2131296279 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_stop:2131296286 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_pause:2131296274 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:notification_channel_name:2131296438 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:auto_clear_focus_behavior_tag:2131034158 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:androidx_compose_ui_view_compose_view_context:2131034154 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:connection_status_connecting:2131296326 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:hid_unsupported_description:2131296354 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:hid_initialization_failed_description:2131296351 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:connection_status_ready:2131296329 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_session_missing_both:2131296517 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_session_missing_device:2131296518 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_session_missing_script:2131296519 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:tag_on_apply_window_listener:2131034205 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:tag_window_insets_animation_callback:2131034214 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:inspection_slot_table_set:2131034178 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:compose_view_saveable_id_tag:2131034163 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:is_pooling_container_tag:2131034179 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:view_tree_on_back_pressed_dispatcher_owner:2131034231 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:view_tree_saved_state_registry_owner:2131034232 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:view_tree_disjoint_parent:2131034228 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_arrow_back:2130968586 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_back:2131296313 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:default_popup_window_title:2131296332 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:view_tree_view_model_store_owner:2131034233 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:m3c_dialog:2131296406 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_connection_status:2131296316 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_session_device_label:2131296516 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:scripts_empty:2131296469 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_local_acceptance_note:2131296513 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_different_device_restart_only:2131296512 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_resume_warning:2131296515 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:script_unsupported_warning:2131296468 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_stop_scan:2131296287 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_scan:2131296282 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:wrapped_composition_tag:2131034234 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:setting_timing_jitter:2131296478 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:setting_typo_rate:2131296479 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:setting_word_boundary_delay:2131296480 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:setting_punctuation_multiplier:2131296475 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:setting_thinking_pause_prob:2131296477 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:setting_burst_variation:2131296473 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_bluetooth:2130968587 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_bluetooth_off:2130968588 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_bluetooth_on:2131296315 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_bluetooth_off:2131296314 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_restart:2131296278 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:view_tree_lifecycle_owner:2131034229 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:indeterminate:2131296369 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:state_off:2131296494 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:state_on:2131296495 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:selected:2131296472 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:not_selected:2131296437 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:template_percent:2131296506 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:in_progress:2131296368 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:state_empty:2131296493 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:tag_compat_insets_dispatch:2131034204 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_session_script_label:2131296520 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:script_paste_truncated:2131296464 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:script_limit_reached:2131296463 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:script_char_count:2131296460 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:m3c_snackbar_pane_title:2131296414 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:tab:2131296505 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:switch_role:2131296504 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking style:DialogWindowTheme:2131361792 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking style:FloatingDialogWindowTheme:2131361795 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_typing_session_title:2131296367 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_typing_session_subtitle_connected:2131296365 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_typing_session_subtitle_disconnected:2131296366 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_privacy_section:2131296486 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_privacy_body:2131296485 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_start:2131296284 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:about_features_title:2131296264 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:about_feature_hid:2131296259 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:about_feature_typing:2131296263 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:about_feature_scripts:2131296261 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:about_feature_settings:2131296262 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:about_feature_progress:2131296260 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:about_feature_devices:2131296258 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:about_app_name:2131296256 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:about_description:2131296257 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_version:2131296491 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_keyboard_layout_label:2131296483 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_keyboard_layout_value:2131296484 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_cancel:2131296266 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_delete:2131296267 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_keep_editing:2131296271 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_discard:2131296268 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:script_content_label:2131296461 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:script_title_label:2131296465 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_save:2131296281 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_switch:2131296288 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_start_typing:2131296285 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_bluetooth_settings:2131296265 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_retry:2131296280 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_reconnect:2131296275 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_recent_devices_empty:2131296359 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_make_phone_visible:2131296272 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:add_device_empty:2131296290 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:action_reset_defaults:2131296277 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_check_circle:2130968595 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_radio_unchecked:2130968611 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_permission_granted:2131296319 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_permission_missing:2131296320 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:add_device_paired_label:2131296293 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:add_device_pairing_status:2131296295 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:add_device_pairing_confirm_hint:2131296294 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:add_device_connecting_status:2131296289 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:add_device_location_needed:2131296292 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:scripts_selected_badge:2131296470 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:tag_state_description:2131034209 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:tag_accessibility_actions:2131034200 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_action_clickable_span:2131034112 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:tag_accessibility_clickable_spans:2131034201 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_delete:2130968597 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_session_title:2131296521 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_title:2131296489 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_about_section:2131296481 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_delete_script:2131296317 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_edit:2130968604 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_edit_script:2131296318 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_add_script:2131296311 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:scripts_title:2131296471 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:dialog_delete_script_title:2131296344 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:dialog_discard_message:2131296345 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:dialog_discard_title:2131296346 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:script_content_placeholder:2131296462 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:script_title_placeholder:2131296466 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:script_title_required_error:2131296467 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:dialog_switch_device_title:2131296348 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:dialog_delete_device_title:2131296342 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_remove_recent_device:2131296321 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_settings:2130968612 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:cd_settings:2131296322 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:add_device_title:2131296296 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:dialog_delete_script_message:2131296343 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:hide_in_inspector_tag:2131034174 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_0:2131034113 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_1:2131034114 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_2:2131034125 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_3:2131034136 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_4:2131034139 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_5:2131034140 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_6:2131034141 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_7:2131034142 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_8:2131034143 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_9:2131034144 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_10:2131034115 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_11:2131034116 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_12:2131034117 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_13:2131034118 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_14:2131034119 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_15:2131034120 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_16:2131034121 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_17:2131034122 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_18:2131034123 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_19:2131034124 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_20:2131034126 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_21:2131034127 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_22:2131034128 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_23:2131034129 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_24:2131034130 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_25:2131034131 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_26:2131034132 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_27:2131034133 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_28:2131034134 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_29:2131034135 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_30:2131034137 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:accessibility_custom_action_31:2131034138 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:add_script_title:2131296297 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:edit_script_title:2131296350 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:pooling_container_listener_holder_tag:2131034192 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_notifications_title:2131296446 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_notifications_rationale:2131296445 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_bluetooth_advertise_title:2131296440 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_bluetooth_advertise_rationale:2131296439 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_bluetooth_connect_title:2131296442 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_bluetooth_connect_rationale:2131296441 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_bluetooth_scan_title:2131296444 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_bluetooth_scan_rationale:2131296443 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_status_granted:2131296447 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_status_required:2131296449 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:permission_status_optional:2131296448 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_device_laptop:2130968600 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:device_type_laptop:2131296336 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:device_type_desktop:2131296335 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_device_desktop:2130968599 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:device_type_computer:2131296334 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_device_phone:2130968602 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:device_type_phone:2131296338 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_device_audio:2130968598 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:device_type_audio:2131296333 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_device_peripheral:2130968601 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:device_type_peripheral:2131296337 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking drawable:ic_device_wearable:2130968603 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:device_type_wearable:2131296340 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:device_type_unknown:2131296339 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_status_typing:2131296527 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_status_completed:2131296522 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:typing_status_stopped:2131296526 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:home_recent_devices_title:2131296360 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:default_error_message:2131296331 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking attr:alpha:2130771970 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking attr:lStar:2130771995 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:connection_status_retry_hint:2131296330 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:compose_prefetch_scheduler:2131034162 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_theme_section:2131296488 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_about_subtitle:2131296482 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_privacy_subtitle:2131296487 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:add_device_hint:2131296291 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:setting_correction_pause:2131296474 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:theme_light:2131296508 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:theme_dark:2131296507 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:theme_system:2131296509 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:settings_typing_section:2131296490 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:preset_custom:2131296454 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:setting_speed_wpm:2131296476 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:range_start:2131296456 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking string:range_end:2131296455 reachable: referenced from in_memory_r8_base_classes0.dex
+Marking id:report_drawn:2131034193 reachable: referenced from in_memory_r8_base_classes0.dex
+android.content.res.Resources#getIdentifier present: true
+Web content present: false
+Referenced Strings:
+descriptor
+com.shyam.autotypex1.action.PAUSE_TYPING
+​
+onResetToDefaults
+AUDIO
+java.lang.Integer
+com.shyam.autotypex1.action.RESTART_T...
+android.widget.ViewGroup
+TAKEN
+$this$item
+canShowPermissionRationale
+Rgb565
+Compose:abandons
+java.lang.CharSequence
+STOP
+devices
+EmojiSupportMatch.All
+SHOW_TRANSLATED
+java.io.Serializable
+com.shyam.autotypex1.action.START_TYPING
+textSelectionRange
+ACTION_PRESS_AND_HOLD
+left
+kotlinx.coroutines.DefaultExecutor
+FocusOwnerImpl:dispatchKeyEvent
+FontFamily.Serif
+notnull
+SEL
+onPrivacyPolicyClick
+Strategy.HighQuality
+S_RESUMING_BY_RCV
+role
+SurfaceContainerHigh
+Selection
+emoji2.text.DefaultEmojiConfig
+androidx.compose.foundation.lazy.layo...
+POST_NOTIFICATIONS
+H
+Prefix
+InitialPending
+Surface
+result
+DeferredAnimation
+S
+NumberPassword
+androidx.view.accessibility.Accessibi...
+EXTRA_BENCHMARK_OPERATION
+_
+a
+Center
+completedExpandBuffersAndPauseFlag$vo...
+b
+address
+c
+ACTION_CLEAR_ACCESSIBILITY_FOCUS
+Infinity
+Compose:unobserve
+BEG
+e
+f
+g
+AndroidOwner:androidViewMeasure
+unsupportedReport
+kotlin.String
+RESUMING_BY_EB
+permissionsViewModel
+m
+FillableData
+OnClick
+r
+s
+SUSPEND
+java.lang.Module
+TypefaceCompatApi26Impl
+x
+appContext
+FAST
+ProgressBarRangeInfo
+TRUNCATE
+Comparable
+CornerExtraSmallTop
+Start
+reader
+isTagEnabled
+emailAddress
+transactionContext
+RIGHT_WORD
+Placement
+Checkbox
+Multiply
+ACTION_SCROLL_FORWARD
+compose:lazy:prefetch:compose
+Short
+ExpandOrCollapseIndicator
+CornerLargeIncreased
+Rgb
+BEGIN_EXCLUSIVE
+Bottom
+End
+BLUETOOTH_SCAN
+cid
+androidx.view.accessibility.Accessibi...
+UNDO
+COMPLETING_WAITING_CHILDREN
+RESULT_BASELINE_PROFILE_NOT_FOUND
+onRecentDeviceClick
+RESULT_DELETE_SKIP_FILE_SUCCESS
+PAGE_DOWN
+SDK_INT
+WordBreak.None
+unsupported
+provider
+$this$NavDisplay
+root
+NaN
+kotlinx.coroutines.main.delay
+navigationBars
+DisplaySmall
+$$compose
+kotlin.collections.List
+args
+TAP_TO_CONNECT
+compose:lazy:prefetch:execute:item
+ACTION_ARGUMENT_SET_TEXT_CHARSEQUENCE
+typo_rate
+android.view.View$AttachInfo
+java.lang.Float
+Dispatchers.IO
+com.shyam.autotypex1.ui.navigation.Se...
+resolvedTableNames
+GestureEnd
+f507ec93273eb763fb414cf893189e21
+InactivePendingWork
+SharingStarted.Eagerly
+BodySmall
+LookaheadLayingOut
+androidx.profileinstaller.action.SAVE...
+android.os.Build$VERSION
+LocalGraphicsContext
+executor
+primitiveSerializer
+AndroidOwner:draw
+kotlin.Double.Companion
+onOpenBluetoothSettingsClick
+DisplayMediumEmphasized
+write
+StateDescription
+toggleableState
+EmojiSupportMatch.Default
+$this$Button
+byte
+TextSubstitution
+ON_DOWNGRADE
+kotlin.jvm.functions.Function3
+kotlin.jvm.functions.Function4
+predictivePopTransitionSpec
+kotlin.jvm.functions.Function1
+kotlin.jvm.functions.Function2
+addDeviceViewModel
+Square
+kotlin.jvm.functions.Function0
+NEW_LINE
+Modulate
+kotlin.jvm.functions.Function9
+kotlin.jvm.functions.Function7
+kotlin.jvm.functions.Function8
+creditCardNumber
+kotlin.jvm.functions.Function5
+kotlin.jvm.functions.Function6
+BLUETOOTH_ADVERTISE
+hash
+NothingSerialDescriptor
+foreignKeys
+initialState
+birthDateYear
+ACTION_SCROLL_IN_DIRECTION
+hidServiceController
+scriptText
+Restart
+LINE_RIGHT
+maxTextLength
+VIEW_DISAPPEAR
+ACTION_PAGE_UP
+Unreachable
+LocalProvidableLocaleList
+correction_pause_max_ms
+java.lang.String
+BodyLargeEmphasized
+%.1fx
+TextStringSimpleNode::measure
+HorizontalScrollAxisRange
+Outline
+Unspecified
+Default
+AndroidEdgeEffectOverscrollEffect
+invisible_actions
+LookaheadMeasuring
+comparator
+Drag
+Compose:insertMovableContent
+onSaveClick
+CONNECTED
+Lighten
+All
+AboutRoute
+New
+onMakeVisibleClick
+Carousel
+MaxTextLength
+workerCtl$volatile
+android.widget.CheckBox
+correction_pause_min_ms
+translateY
+translateX
+android.view.accessibility.extra.DATA...
+Plus
+OnSecondaryContainer
+void
+Tertiary
+Timeout
+statusBarStyle
+android.car.EXTENSIONS
+SELECT_PAGE_UP
+compose:lazy:prefetch:nested
+REAL
+StructuralEqualityPolicy
+_id
+edittext
+kotlin.Throwable
+_handled$volatile
+RequestFocus
+Horizontal
+autotype_typing_settings_prefs
+PHONE
+displayCutout
+Any
+NO_VALUE
+sendAccessibilitySemanticsStructureCh...
+SegmentTick
+ROLLBACK
+InMeasureBlock
+Companion
+kotlin.time.Instant
+kotlin.Annotation
+SkipSubtreeAndContinueTraversal
+REDO
+Invalid
+Strictness.None
+High
+openBluetoothSettings
+4rfv5tgb
+BITMAP
+mandatorySystemGestures
+android.bluetooth.adapter.action.REQU...
+newConfig
+dataBuilder
+Array
+_size$volatile
+com.shyam.autotypex1.ui.navigation.Sc...
+onConfirmSwitchDevice
+UNKNOWN
+initialExtras
+DstOut
+fileName
+_isCompleting$volatile
+Bradford
+accessibility
+endColor
+polyBase2Serializers
+STOP_AND_RESET_REPLAY_CACHE
+impl
+centerColor
+password
+kotlinx.coroutines.scheduler.keep.ali...
+DELETE_NEXT_CHAR
+NotByUser
+currentInfo
+DisplayMedium
+launchPermissionRequest
+state
+element
+FontFamily.Monospace
+SLOW
+ACTION_SCROLL_DOWN
+SelectionHandleInfo
+SELECT_RIGHT_WORD
+android.view.ViewRootImpl
+TextDecoration.
+OnSurfaceVariant
+input
+Attached
+selected_script_id
+remoteInputs
+android.bluetooth.adapter.action.REQU...
+items
+0123456789ABCDEF
+$this$BoxWithConstraints
+CollectionInfo
+on_delete
+Rtl
+GetTextLayoutResult
+SELECT_LINE_END
+MergeIfPossible
+ToggleableState
+getThreadSession
+android.bluetooth.device.action.FOUND
+ComposeInternal
+builder
+liveRegion
+DstIn
+setRemoveOnCancelPolicy
+receive
+OnPrimaryContainer
+getParent
+internalQueryExecutor
+gradient
+Normal
+androidx.lifecycle.ViewModelProvider....
+runnable
+dflt_value
+PaneTitle
+Hint
+converter
+source
+SelectionStart
+Compose:Composer.dispose
+Compose
+Container
+java.lang.Short
+Search
+OnTertiary
+android.widget.Button
+Oklab
+androidx.view.accessibility.Accessibi...
+DEFERRED
+Eraser
+INTEGER
+actual
+normalizedText
+DELETE_PREV_CHAR
+tableIds
+DIAGNOSTIC_PROFILE_IS_COMPRESSED
+typingEngine
+phoneNumber
+Medium
+Enter
+connectionWrapper
+INTERRUPTED_RCV
+Iterable
+font_variation_settings
+DpAnimation
+EmojiSupportMatch.None
+tint
+TextSelectionRange
+Stylus
+SEALED
+CREATED
+ContentOrRtl
+NO_OWNER
+com.shyam.autotypex1.ui.navigation.Ab...
+androidx.content.action.LOAD_EMOJI_FONT
+typingSettings
+InverseOnSurface
+Password
+theme_mode
+SurfaceTint
+Fab
+rotation
+EXTRA_SKIP_FILE_OPERATION
+cursive
+SurfaceContainerLowest
+captionBar
+pair
+Paragraph
+endY
+endX
+PASTE
+Sentences
+short
+FALSE
+startY
+MINUTES
+startX
+HeadlineSmall
+COMPLETING_RETRY
+Strategy.Unspecified
+android.bluetooth.adapter.action.DISC...
+Function10
+TypefaceCompat.createFromFontInfo
+CornerExtraLargeTop
+android.widget.RadioButton
+android.widget.ImageView
+Function14
+ACCESSIBILITY_CLICKABLE_SPAN_ID
+Function13
+Function12
+NotUsed
+Function11
+imeAction
+Function18
+Function17
+ACTION_PAGE_LEFT
+Function16
+Function15
+RedirectCancelled
+FAILED
+shouldShowRequestPermissionRationale
+POISONED
+font_ttc_index
+onDeleteClick
+Boolean
+$this$toBuilder
+ACTION_SHOW_ON_SCREEN
+Function21
+Function20
+customActions
+PreEnter
+Function22
+CustomActions
+robolectric
+onDelete
+strokeLineJoin
+BUFFERED
+Function19
+.apk
+CHANNEL_CLOSED
+polyBase2DefaultSerializerProvider
+android.settings.BLUETOOTH_SETTINGS
+SharingStarted.Lazily
+java.lang.Throwable
+/data/misc/profiles/cur/0/
+ApplyPending
+Outlined
+kotlin.collections.ArrayList
+migrationContainer
+undefined
+android.widget.SeekBar
+INITIALIZED
+Deletion
+REMOVE
+addressLocality
+deqIdx$volatile
+onClearDraft
+LineHeightStyle.Alignment.Bottom
+ACTION_DRAG_START
+.immediate
+TAB
+SecureOff
+char
+None
+onUpdate
+kotlin.Char.Companion
+onAddDeviceClick
+initialTitle
+Bevel
+RESULT_INSTALL_SUCCESS
+Send
+internalTransactionExecutor
+CollectionItemInfo
+BoundReached
+forwardInfo
+KEY_COMPONENT_ACTIVITY_REGISTERED_KEYS
+trailingIcon
+onDisconnectClick
+ALIGN_RIGHT
+CLOSE_HANDLER_INVOKED
+group
+java.lang.Cloneable
+Compose:deactivate
+androidx.compose.runtime.SnapshotStat...
+_rootCause$volatile
+kotlin.uuid.Uuid
+LabelLarge
+history
+Alpha8
+ListIterator
+SELECT_LEFT_WORD
+openHelper
+targetUnit
+Copy
+androidx.compose.ui.semantics.shapeRect
+onGrantPermissionsClick
+android.support.action.showsUserInter...
+kotlin.jvm.functions.Function18
+SELECT_NEXT_PARAGRAPH
+kotlin.jvm.functions.Function19
+LocalImageVectorCache
+CLOSED
+kotlin.jvm.functions.Function14
+kotlin.jvm.functions.Function15
+kotlin.jvm.functions.Function16
+values
+kotlin.jvm.functions.Function17
+kotlin.jvm.functions.Function10
+isContainer
+kotlin.jvm.functions.Function11
+LocalFocusManager
+kotlin.jvm.functions.Function12
+kotlin.jvm.functions.Function13
+LineHeightStyle.Trim.None
+findViewByAccessibilityIdTraversal
+Idle
+HardLight
+kotlin.String.Companion
+LocalDensity
+ActiveParent
+FontFamily.Cursive
+ACTION_SHOW_TOOLTIP
+clear
+kotlin.jvm.functions.Function21
+kotlin.jvm.functions.Function22
+ContextClick
+jClass
+addFontFromAssetManager
+android.bluetooth.adapter.extra.STATE
+kotlin.jvm.functions.Function20
+onRequestDeleteRecentDevice
+LEFT_WORD
+DstOver
+mAttachInfo
+classes.dex
+_cur$volatile
+Left
+android.view.ViewStructure.extra.EXTR...
+insertInorderBarrier
+kotlin.Cloneable
+SurfaceContainerHighest
+path
+CornerLargeEnd
+Decimal
+Button
+compatTransactionCoroutineExecute
+CONNECTING
+kotlin.reflect.jvm.internal.Reflectio...
+PARKING
+CutText
+COLLAPSED
+class2ContextualFactory
+DEFAULT_TEST_TAG
+addObserver
+TertiaryContainer
+ContentQueryWrapper.query
+ClearTextSubstitution
+ON_ANY
+guava.concurrent.generate_cancellatio...
+$serializer
+route
+ON_PAUSE
+onConnectedNavigateHome
+TraceCompat
+Link
+Recomposer:animation
+getEmojiConsistencySet
+Set
+OnAutofillText
+DROP_LATEST
+ExitTransition.KeepUntilTransitionsFi...
+androidx.compose.foundation.layout.Co...
+kotlin.jvm.internal.IntCompanionObject
+isSensitiveData
+kotlin.Boolean.Companion
+kotlin.Nothing
+RESULT_DESIRED_FORMAT_UNSUPPORTED
+PrimaryContainer
+typeParams
+SELECT_LINE_RIGHT
+EnterTransition.None
+com.shyam.autotypex1.action.STOP_TYPING
+PERMIT
+android.os.SystemProperties
+HomeRoute
+Recomposer:recompose
+IsPlacedInApproach
+ErrorContainer
+personNamePrefix
+Dismissed
+SYSTEM
+Linearity.Linear
+CornerSmall
+missingDelimiterValue
+CancelTraversal
+permissions_requested
+listener
+AwaitContinuation
+Compose:onForgotten
+Clickable
+kotlin.Boolean
+List
+DORMANT
+parcel
+TertiaryFixedDim
+SELECT_HOME
+Redirected
+Weight
+Role
+navigation_bar_height
+kotlin.time.Duration
+onBackConfirmed
+java.lang.annotation.Annotation
+com.shyam.autotypex1.action.DISCONNECT
+PERIPHERAL
+android.permission.BLUETOOTH_CONNECT
+OnPrimaryFixedVariant
+android.bluetooth.adapter.action.DISC...
+AutoTypeHid
+font_weight
+Measurement
+AndroidOwner:onMeasure
+TERMINATED
+compositionLocalMap
+ACTION_SET_SELECTION
+title
+androidx.view.accessibility.Accessibi...
+LineHeightStyle.Mode.Minimum
+kotlin.collections.Map
+polyBase2NamedSerializers
+load
+ProfileInstaller
+java.lang.Boolean
+selector
+Leading
+classSimpleName
+EXCLUSIVE
+onScanWithLocationCheck
+SELECT_DOWN
+pathData
+TitleMedium
+und
+trimPathStart
+Filled
+scriptId
+on_update
+kotlin.collections.MutableIterable
+DEFAULT
+strokeMiterLimit
+CornerExtraLarge
+DROP_OLDEST
+android.support.allowGeneratedReplies
+SetText
+viewportHeight
+OnSurface
+InsertTextAtCursor
+tables
+androidx.activity.result.contract.ext...
+_removedRef$volatile
+androidx.view.accessibility.Accessibi...
+action
+text
+Captured
+LocalFontFamilyResolver
+blockingTasksInBuffer$volatile
+cookie
+primary.prof
+encoder
+CornerLargeStart
+$this$collectionSize
+CornerExtraLargeIncreased
+com.shyam.autotypex1.ui.navigation.Pr...
+Byte
+arch_disk_io_
+typingSettingsRepository
+StartEllipsis
+LocalClipboardManager
+ACTION_CLEAR_SELECTION
+TestTagsAsResourceId
+LongPress
+Right
+Confirm
+InvisibleToUser
+Off
+extra_from_notification
+file
+onScreenOpened
+traversalIndex
+CancellableContinuation
+kotlin.jvm.internal.ShortCompanionObject
+Linearity.FontHinting
+map
+Final
+$this$OutlinedButton
+COM
+max
+ACTION_PAGE_RIGHT
+menu
+textview
+NO_OP
+Italic
+onMakePhoneVisibleClick
+ACTION_HIDE_TOOLTIP
+EmojiCompat.MetadataRepo.create
+onRestartClick
+RESUMED
+onAddClick
+KEY_COMPONENT_ACTIVITY_PENDING_RESULT
+onFocusStateChange
+consumed$volatile
+Luminosity
+TitleSmallEmphasized
+LineHeightStyle.Trim.FirstLineTop
+ContinueTraversal
+mVisibleInsets
+isEditable
+Primary
+selected
+sendersAndCloseStatus$volatile
+birthDateMonth
+BLUETOOTH_OFF
+onWheelScrollStopped
+personMiddleName
+null
+font_italic
+typeSerial0
+Throwable
+Collection
+androidx.lifecycle.internal.SavedStat...
+phoneNational
+NonCancellable
+UNDISPATCHED
+androidx.compose.ui.semantics.shapeRe...
+SlowEffects
+Src
+ACTION_SCROLL_RIGHT
+GetScrollViewportLength
+DefaultEffects
+androidx.savedstate.SavedStateRegistry
+Clear
+asyncTraceEnd
+android.permission.BLUETOOTH_ADVERTISE
+systemBarsIgnoringVisibility
+hidConnectionManager
+STARTED
+kotlin.Byte.Companion
+Inactive
+Round
+onConfirmDeleteRecentDevice
+NeverEqualPolicy
+selectedScriptRepository
+TextHandleMove
+DONE_RCV
+contentEquals
+android.bluetooth.adapter.extra.DISCO...
+Error
+androidx.navigation3.runtime.NavBackS...
+Trace
+uuidString
+androidx.core.view.inputmethod.Editor...
+COMPUTER
+collectionItemInfo
+Completed
+callback
+UNINITIALIZED
+RESUME_TOKEN
+writer
+ACTION_PASTE
+ContentCapture:sendAppearEvents
+android.graphics.FontFamily
+Vertical
+onImeActionPerformed
+SELECT_LEFT_CHAR
+PUBLICATION
+navigationBarsIgnoringVisibility
+popTransitionSpec
+themeMode
+PrivacyPolicyRoute
+Dialog:
+CENTER
+predicate
+observer
+Unknown
+java.lang.Long
+TRACE_TAG_APP
+onThemeSelected
+imeAnimationSource
+onClosed
+CUT
+BackgroundTextMeasurement
+Background
+dismissAction
+min_wpm
+ContentCapture:changeChecker
+Butt
+input_method
+Float
+draftStore
+defaultCreationExtras
+unique
+Expand
+ClearHistory
+setCurrentState
+OnTertiaryContainer
+typingState
+onStopClick
+0s
+onTurnOnBluetoothClick
+long
+min
+kotlinx.coroutines.channels.defaultBu...
+ACTION_PAGE_DOWN
+classes_to_restore
+isTraversalGroup
+Exclusion
+6yhn7ujm
+getBoolean
+android_metadata
+onOpenSettingsClick
+kotlin.UInt
+SECONDS
+TextFieldLineLimits.SingleLine
+bondedAddresses
+fillableData
+LocalFontLoader
+android.widget.EditText
+PRA
+ON_CONFIGURE
+thinking_pause_probability
+contentDataType
+OnLongClick
+LookaheadMeasurement
+LocalClipboard
+postalCode
+ShuttingDown
+3edc
+timing_jitter
+PasteText
+DESC
+FontFamily.Default
+getAllUncoveredSemanticsNodesToIntObj...
+androidx.profileinstaller.action.INST...
+ON_START
+KEY_COMPONENT_ACTIVITY_LAUNCHED_KEYS
+birthDateFull
+getAccessibilityViewId
+kotlinx.coroutines.io.parallelism
+missingPermissions
+monospace
+collection
+com.shyam.autotypex1.action.RESET_TYPING
+WARNING
+BluetoothOff
+eSerializer
+android.view.DisplayInfo
+profileInstalled
+semanticAction
+android.util.Size
+androidx.lifecycle.internal.SavedStat...
+IsEditable
+_isTerminated$volatile
+innerPadding
+Compose:applyChanges
+InputText
+ToggleOff
+SELECT_LINE_START
+ColorBurn
+Empty
+onBackPressedCallback
+Iterator
+android.view.accessibility.extra.EXTR...
+themeRepository
+SetProgress
+_connection
+registry
+onScriptsClick
+creditCardExpirationYear
+DELETE_NEXT_WORD
+_decisionAndIndex$volatile
+OnSecondary
+debug.layout
+LocalResourceIdCache
+onSettingsClick
+java.lang.Object
+STARTTHUMB
+dexopt/baseline.profm
+kotlinx.coroutines.bufferedChannel.se...
+extendedPostalCode
+9ol.
+ContentType
+Strictness.Normal
+prefix
+HeadlineLargeEmphasized
+DELETE_TO_LINE_END
+LiveRegion
+state1
+getViewRootImpl
+onRefreshCompleted
+delimiter
+internalTracker
+permissions
+Uninitialized
+NONE
+onEditClick
+kotlinx.coroutines.semaphore.maxSpinC...
+ShutDown
+LEFT_CHAR
+java.util.Set
+SELECT_PAGE_DOWN
+androidx.compose.ui.semantics.shapeCo...
+Suffix
+Switch
+TopBar
+kotlin.Function20
+result_code
+_delayed$volatile
+kotlin.Function21
+kotlin.Function22
+DELETE_SKIP_FILE
+Heading
+AutoTypeX1:TypingWakeLock
+androidx.compose.ui.semantics.id
+gender
+kotlin.collections.MutableMap
+signature
+DisplayLarge
+ActivityResultRegistry
+createFromFamiliesWithDefault
+Clip
+kotlin.Function16
+kotlin.Function17
+savedStateRegistry
+kotlin.Function14
+com.shyam.autotypex1.ui.navigation.Ad...
+kotlin.Function15
+NO_THREAD_ELEMENTS
+kotlin.Function18
+Char
+INTERRUPTED_SEND
+kotlin.Function19
+Visible
+velocityVector
+getDisplayInfo
+event
+kotlin.Function12
+kotlin.Function13
+requestEnableBluetooth
+kotlin.Function10
+kotlin.Function11
+$this$OutlinedTextField
+SecondaryFixedDim
+DARK
+COPY
+PENDING
+initialInfo
+androidx.profileinstaller.action.BENC...
+kotlin.ULong
+Compose:onPositionedCallbacks
+LabelMedium
+uiState
+kotlinx.serialization.Polymorphic
+updateSemanticsNodesCopyAndPanes
+Tab
+connectionElementKey
+outState
+kotlin.
+ACTION_SET_TEXT
+java.lang.Comparable
+kotlinx.coroutines.flow.MutableStateFlow
+AndroidOwner:outOfFrameExecutor
+DstAtop
+IsContainer
+UnfocusedEmpty
+msg
+Done
+BLOB
+Characters
+OnPrimaryFixed
+float
+Cursor
+autotypex1.db
+CornerNone
+reference
+BodyLarge
+java.lang.Enum
+progressBarRangeInfo
+TextField
+from
+android.permission.POST_NOTIFICATIONS
+enqIdx$volatile
+SecondaryFixed
+Strategy.Balanced
+CharSequence
+_exceptionsHolder$volatile
+decoder
+StopInput
+0123456789abcdef
+TypingSessionRoute
+inputTextSuggestionState
+Softlight
+2wsx
+DATA
+FocusTransactions:requestFocus
+Content
+androidx.core.view.inputmethod.Editor...
+file_id
+INSERT
+ime
+AndroidOwner:measureAndLayout
+lastVisibleItem:index
+android.text.EmojiConsistency
+configuration
+producerIndex$volatile
+localRect
+ACTION_CUT
+error
+Strictness.Unspecified
+DESELECT
+kotlin.Byte
+com.shyam.autotypex1.ui.navigation.Ty...
+BEGIN_DEFERRED
+_parentHandle$volatile
+array
+latestEvent
+SelectableGroup
+value
+TextMotion.Animated
+Secondary
+REUSABLE_CLAIMED
+0x%08x
+TestTag
+TitleLarge
+resources
+fontMetrics
+command
+int
+androidx.activity.result.contract.act...
+LabelSmallEmphasized
+onStartTypingClick
+serif
+stmt
+providers
+exception
+Delete
+_state$volatile
+IsTraversalGroup
+androidx.activity.result.contract.ext...
+String
+androidx.compose.ui.layout.WindowInse...
+ExitTransition.None
+actionIntent
+CROSSED
+$this$LazyColumn
+Compose:sideeffects
+WordBreak.Unspecified
+VerbatimTts
+AndroidOwner:onTouch
+deviceType
+androidx.activity.result.contract.act...
+Function1
+Function0
+receiveCatching
+Function3
+Function2
+Function5
+Function4
+Function7
+SetSelection
+Function6
+burst_variation
+kotlin.jvm.functions.
+kotlinx.coroutines.scheduler.default....
+Xor
+VerticalScrollAxisRange
+DAYS
+android.intent.extra.PROCESS_TEXT_REA...
+LookaheadPlacement
+LayingOut
+fillColor
+Function9
+Function8
+ContentOrLtr
+LocalInputManager
+kotlin.jvm.internal.LongCompanionObject
+EmojiCompat.EmojiCompatInitializer.run
+android.os.Parcelable
+RESULT_PARSE_EXCEPTION
+ColorDodge
+Hyphens.None
+Compose:recompose
+punctuation_multiplier
+androidx.lifecycle.viewmodel.internal...
+androidx.lifecycle.BundlableSavedStat...
+HeadlineMediumEmphasized
+Initial
+Startup
+acc
+HeadlineLarge
+Email
+recent_devices
+androidx.profileinstaller.action.SKIP...
+Miter
+Gpu
+startColor
+addSuppressed
+CSLCompat
+ACTION_SET_PROGRESS
+RESULT_OK
+androidx.core.view.inputmethod.Editor...
+onBusyNoticeShown
+_resumed$volatile
+add
+addressCountry
+kotlin.jvm.internal.BooleanCompanionO...
+index_
+trimPathEnd
+systemfont
+LIGHT
+RadioButton
+IsSensitiveData
+autotype_permissions_prefs
+savedState
+SaveableStateRegistry:
+phoneCountryCode
+stateDescription
+compose:lazy:prefetch:update_nested_p...
+strokeWidth
+textSubstitution
+_invoked$volatile
+ACTION_CLEAR_FOCUS
+Em
+ACTION_SCROLL_BACKWARD
+Preparing
+draftTitle
+WordBreak.Phrase
+androidx.compose.foundation.text.inli...
+TextAnnotatedStringNode:measure
+strokeLineCap
+FontProvider.getFontFamilyResult
+oldValue
+ACTION_SCROLL_UP
+BITMAP_MASKABLE
+Down
+SHOW_ORIGINAL
+seqno
+checkForSemanticsChanges
+com.shyam.autotypex1.ui.navigation.Ad...
+androidx.view.accessibility.Accessibi...
+UserInput
+Replacement
+label
+message
+ACTION_DRAG_DROP
+Mouse
+densityCompatHelper
+Offset.Unspecified
+Measuring
+Previous
+SurfaceContainerLow
+FontProvider.getProvider
+START
+ImeAction
+SurfaceDim
+PageDown
+ROOM
+creditCardExpirationDay
+tail$volatile
+1.2.0
+username
+Enum
+centerY
+grantResults
+OutlineVariant
+centerX
+UNDEFINED
+Go
+isShowingTextSubstitution
+PostExit
+OnBackground
+ACTION_CONTEXT_CLICK
+dexopt/baseline.prof
+kotlinx.coroutines.internal.StackTrac...
+createSegment
+_isCompleted$volatile
+observerDispatcher
+LinkTestMarker
+shape
+SettingsRoute
+runningWorkers$volatile
+rememberCompositionContext
+androidx.compose.ui.input.pointer.Poi...
+script
+Top
+FLOA
+RESULT_NOT_WRITABLE
+.dp
+.xml
+Snackbar
+RESULT_INSTALL_SKIP_FILE_SUCCESS
+Strictness.Loose
+other
+compose:lazy:prefetch:execute:urgent
+LabelSmall
+SurfaceContainer
+URI
+valueVector
+androidx$room$IMultiInstanceInvalidat...
+LocalViewConfiguration
+androidx.view.accessibility.Accessibi...
+Strategy.Simple
+kotlin.Long
+.em
+TextContextMenuDataTraverseKey
+CHARACTER_PALETTE
+androidx.view.accessibility.Accessibi...
+Completing
+Style
+UPDATE
+addressRegion
+Width
+ALIGN_LEFT
+head$volatile
+Focused
+android.settings.APPLICATION_DETAILS_...
+Text
+Lab
+scheduleFrameEndCallback
+Xyz
+DESTROYED
+OnPositionedDispatch
+NORMAL
+clearDraft
+ATOMIC
+ActionPerformed
+kotlin.collections.Collection
+_decision$volatile
+paneTitle
+android.os.IBinder
+receivers$volatile
+scaleX
+scaleY
+coroutineScope
+Hyphens.Auto
+new
+settings
+systemGestures
+read
+inputText
+MagnifierPositionInRoot
+LocalAutofillTree
+unit
+java.util.List
+EXTRA_INPUT_CONTENT_INFO
+kClass
+lastScheduledTask$volatile
+imeAnimationTarget
+scrollAxisRange
+kotlin.Int
+handleLifecycleEvent
+COMPLETING_ALREADY
+Indeterminate
+serializer
+java.lang.Iterable
+rect
+kotlinx.coroutines.DefaultExecutor.ke...
+Phone
+NeverMerge
+TitleSmall
+Modifier
+%d:%02d:%02d
+androidx.activity.result.contract.ext...
+Collapse
+No
+Keyboard
+CompositionErrorContext
+windowConfiguration
+FastEffects
+Lsq2
+getContentCaptureSessionCompat
+onBackClick
+kotlin.Float.Companion
+Main
+On
+LineHeightStyle.Alignment.Proportional
+PT
+notifyInvalidatedObservers
+_prev$volatile
+sqLiteDatabase
+getAppBounds
+layoutResult
+getLocalSavedStateRegistryOwner
+AccessibilityNodeInfo.roleDescription
+CornerMedium
+Inner
+Recomposing
+android.widget.HorizontalScrollView
+recentDeviceRepository
+appContainer
+TypefaceCompatApi29Impl
+emojiCompat
+polyBase2DefaultDeserializerProvider
+NO_CLOSE_CAUSE
+_content.txt
+androidx$room$IMultiInstanceInvalidat...
+ERROR
+com.shyam.autotypex1.ui.navigation.Ho...
+androidx.compose.ui.platform.AndroidC...
+creditCardExpirationMonth
+Cut
+android.permission.BLUETOOTH_SCAN
+$this$FlowRow
+verticalScrollAxisRange
+targetVector
+BEGIN_IMMEDIATE
+addFilter
+_COROUTINE.
+_closeCause$volatile
+REMOVE_FROZEN
+_Impl
+kotlin.Short.Companion
+KeyboardTap
+androidx.savedstate.Restarter
+$this$buildSerialDescriptor
+kotlinx.coroutines.semaphore.segmentSize
+android.view.accessibility.extra.DATA...
+DROP_SHADER_CACHE
+onStartClick
+kotlin.collections.ListIterator
+SurfaceBright
+waterfall
+SingleLineCodepointTransformation
+ACTION_SELECT
+viewportWidth
+streetAddress
+kotlin.Char
+onDeviceClick
+ACTION_ARGUMENT_EXTEND_SELECTION_BOOLEAN
+CornerFull
+Sp
+SrcOver
+navigationIcon
+TertiaryFixed
+dimen
+bluetoothStateObserver
+java.util.ListIterator
+room_table_modification_trigger_
+Label
+android.view.accessibility.extra.EXTR...
+DefaultDispatcher
+kotlin.Double
+1qaz
+lifecycle
+view
+UP
+FastSpatial
+Disabled
+results
+testTag
+BLUETOOTH_CONNECT
+unreachable
+connectionState
+androidx.core.view.inputmethod.Editor...
+creditCardSecurityCode
+FULL
+AccessibilityDelegate
+Long
+name
+onDismissDelete
+Up
+getDescriptor
+next
+string
+Yes
+kotlin.coroutines.jvm.internal.BaseCo...
+android
+kotlin.Function3
+java.lang.module.ModuleDescriptor
+kotlin.Function4
+kotlin.Function1
+kotlin.Function2
+kotlin.Function0
+onPauseClick
+AddDeviceRoute
+Justify
+SrcIn
+LineThrough
+kotlin.Function9
+kotlin.Function7
+kotlin.Function8
+Compose:recordChanges
+androidx.view.accessibility.Accessibi...
+kotlin.Function5
+ContentDataType
+Picker
+kotlin.Function6
+statement
+navigationBarStyle
+Impulse
+wal
+HideFromAccessibility
+SUSPEND_NO_WAITER
+Dispatchers.Main
+Paste
+TraversalIndex
+collectionInfo
+Cancelled
+onDeleteRequest
+graphicsLayer
+.lck
+HOURS
+WRITE_AHEAD_LOGGING
+connectionManager
+android.intent.action.VIEW
+android.view.contentcapture.EventTime...
+window
+$this$TextButton
+personFamilyName
+Cancelling
+MainContent
+tileMode
+sendSegment$volatile
+backStack
+.sp
+getBounds
+rawContent
+EmptyCoroutineContext
+ACTION_ARGUMENT_SELECTION_END_INT
+CPU_ACQUIRED
+word_boundary_ms
+scriptRepository
+item
+kotlin.jvm.internal.FloatCompanionObject
+android.bluetooth.adapter.action.STAT...
+kotlinx.coroutines.scheduler.core.poo...
+kotlinx.coroutines.scheduler.max.pool...
+double
+INSTANCE
+newPassword
+Darken
+smsOTPCode
+getLocalLifecycleOwner
+kotlin.Short
+Low
+showsUserInterface
+android.software.leanback
+BLOCKING
+RecomposePending
+scriptContent
+onRetryClick
+Shape
+tappableElementIgnoringVisibility
+SurfaceVariant
+CHAR
+captionBarIgnoringVisibility
+Span
+DELETE_FROM_LINE_START
+kotlinx.coroutines.bufferedChannel.ex...
+PrimaryFixed
+IsPlacedInLookahead
+android.permission.ACCESS_FINE_LOCATION
+compose:lazy:prefetch:available_time_...
+OnPrimary
+LAZY
+requestDiscoverable
+resuming_sender
+DisplayLargeEmphasized
+9igjgp
+java.util.Map$Entry
+com.shyam.autotypex1.action.RESUME_TY...
+SELECT_UP
+birthDateDay
+StartInput
+IMMINENT
+kotlinx.coroutines.fast.service.loader
+objectInstance
+ScrollToIndex
+EmojiCompatInitializer
+androidx.view.accessibility.Accessibi...
+kotlin.Any
+KEY_COMPONENT_ACTIVITY_REGISTERED_RCS
+coroutineContext
+LineHeightStyle.Mode.Fixed
+IGNORED
+elementDesc
+AnimatedVisibility
+notification
+LocalLayoutDirection
+android.view.View
+java.lang.Byte
+contentType
+onConfirmDelete
+android.view.accessibility.action.ARG...
+UnfocusedNotEmpty
+package
+PausedComposition:applyChanges
+kind
+compose:lazy:schedule_prefetch:index
+kotlin.Long.Companion
+FontFamily.SansSerif
+permissionChecker
+actionIcons
+Applied
+firstVisibleItem:index
+sqlite_
+CANCELLED
+InputTextSuggestionState
+DropdownList
+editableText
+CLOSED_EMPTY
+_title.txt
+kotlin.collections.Iterator
+SecureOn
+job
+SetTextSubstitution
+AutoTypeX1
+androidx.compose.
+enumDescriptor
+systemBars
+unexpected
+draft_
+ExpandIndicator
+SupportSQLite
+NO_RECEIVE_RESULT
+PageRight
+Ltr
+Touch
+elementSerializer
+SelectAll
+INT
+AUTOMATIC
+journal_mode
+kotlin.Enum
+backEvent
+draftContent
+Trailing
+fillType
+sendSemanticsPropertyChangeEvents
+forClass
+scripts
+Size.Unspecified
+ACTION_PREVIOUS_HTML_ELEMENT
+CLOB
+original
+http://schemas.android.com/apk/res/an...
+invalidateNodes
+Compose:initializeView
+Ellipsis
+$this$FilledTonalButton
+androidx.lifecycle.savedstate.vm.tag
+onAboutClick
+WindowInsetsCompat
+android.intent.action.PROCESS_TEXT
+VirtualKey
+TEMP
+HeadlineMedium
+NotInitialized
+IsPopup
+getModule
+owner$volatile
+parent
+hid_connection_channel
+gradientRadius
+android.widget.ProgressBar
+OnSecondaryFixedVariant
+openAppSettings
+onScriptClick
+Insert
+compose:lazy:prefetch:measure
+SCHEDULED
+androidx.savedstate.SavedState
+Untransformed
+androidx.lifecycle.LifecycleDispatche...
+PerformImeAction
+getSuppressed
+ACTION_UNKNOWN
+AndroidOwner:viewLayout
+scriptDao
+defaultLifecycleObserver
+SHOULD_BUFFER
+androidx.compose.ui.input.pointer.Sty...
+LineHeightStyle.Alignment.Center
+traceCounter
+proxy
+kotlin.Unit
+kotlinx.coroutines.scheduler.resoluti...
+FloatRange.Unspecified
+kotlin.jvm.internal.StringCompanionOb...
+DpOffset.Unspecified
+ContentDescription
+FontProvider.query
+ACTION_CLICK
+$this$Card
+:memory:
+PageLeft
+icon
+onDismissDeleteRecentDevice
+_availablePermits$volatile
+java.
+Entry
+backInfo
+RIGHT_CHAR
+expectedTop
+Selected
+GestureThresholdActivate
+Fast
+androidx.compose.text.SpanStyle
+seq
+OnErrorContainer
+LINE_END
+androidx.view.accessibility.Accessibi...
+ACTION_IME_ENTER
+Scrim
+DESKTOP
+Strictness.Strict
+Blocking
+SlowSpatial
+DefaultSpatial
+Dp.Unspecified
+onTrackpadScrollStopped
+_reusableCancellableContinuation$vola...
+DOUB
+ACTION_NEXT_AT_MOVEMENT_GRANULARITY
+room_fts_content_sync_
+config
+db
+BodySmallEmphasized
+ReferentialEqualityPolicy
+ADD
+DOWN
+SELECT_PREV_PARAGRAPH
+CornerLargeTop
+Difference
+ACTION_DRAG_CANCEL
+androidx.view.accessibility.Accessibi...
+Underline
+autoMirrored
+$this$viewModel
+Failed
+Color
+NonDisposableHandle
+PAGE_UP
+SELECT_END
+RectangleShape
+LAPTOP
+beginTransaction
+ShowTextSubstitution
+Dismiss
+END
+ACTION_ACCESSIBILITY_FOCUS
+android.widget.NumberPicker
+frame
+DisplaySmallEmphasized
+ACTION_LONG_CLICK
+onFocusChange
+origin
+measureAndLayout
+android.bluetooth.device.extra.BOND_S...
+extendedAddress
+oldContent
+content
+random
+Number
+onRefreshScheduled
+Hue
+SourceFile
+StaticText
+parkedWorkersStack$volatile
+LINE_START
+valueSerializer
+false
+getDeclaredMethod
+F16
+autotype_theme_prefs
+Middle
+PendingWork
+dispatchOnScrollChanged
+Ascii
+ScrollByOffset
+onLoad
+AndroidOwner:onLayout
+ACTION_MOVE_WINDOW
+HOME
+onScreenClosed
+LocalAutofillManager
+TEXT
+invoke
+max_wpm
+Image
+clipboard
+_queue$volatile
+BottomBar
+androidx.compose.ui.input.nestedscrol...
+java.lang.Character
+context
+TextCompositionRange
+id
+dispatcher
+%07x
+Exit
+MILLISECONDS
+handleScanWithLocationCheck
+TitleLargeEmphasized
+it
+CornerExtraSmall
+ON_OPEN
+UNDECIDED
+IndexForKey
+$this$SingleChoiceSegmentedButtonRow
+Ready
+android.bluetooth.device.extra.PREVIO...
+com.shyam.autotypex1.ui.navigation.Pe...
+Cmyk
+Map
+charset
+Max
+Cancel
+extras
+extra_script_text
+Uri
+Url
+CornerExtraExtraLarge
+delegate
+BodyMedium
+m$
+bundle
+table
+referenceTable
+kotlin.Int.Companion
+LineHeightStyle.Mode.Tight
+personNameSuffix
+kotlin.jvm.functions.Function
+receiveSegment$volatile
+Annotation
+navigateHomeEvents
+onBluetoothIconClick
+textCompositionRange
+AccessibilityClassName
+android.widget.ScrollView
+THUMB
+elementSerializers
+onTypingSettingsChanged
+/data/misc/profiles/ref/
+androidx.navigation.runtime.NavKey
+android:text
+OnTertiaryFixedVariant
+newUsername
+OnError
+Detached
+second
+cleanedAndPointers$volatile
+personMiddleInitial
+Indefinite
+TextFieldInputState
+strokeColor
+updatedAt
+Polite
+kotlin.Number
+NULL
+TOO_LATE_TO_CANCEL
+PermissionsRoute
+Dst
+ms
+TRUE
+Double
+ROL
+entry
+onDraftChanged
+android.settings.LOCATION_SOURCE_SETT...
+focused
+LINE_LEFT
+p0
+p1
+ComplexColorCompat
+ns
+SELECT_LINE_LEFT
+positioner
+keys
+androidx.compose.ui.semantics.testTag
+addFontFromBuffer
+InverseSurface
+sql
+SupportSQLiteLock
+kotlin.UShort
+inParcel
+ACTION_SCROLL_LEFT
+$this$ExtendedFloatingActionButton
+kotlin.Comparable
+Height
+ScriptsRoute
+efc7589eb63e37aa8f15a38f264a3bc6
+script_drafts
+ComposeViewContext
+baseKey
+COROUTINE_SUSPENDED
+TRACK
+android.widget.Spinner
+kotlin.UByte
+initializers
+_LifecycleAdapter
+SELECT_ALL
+LineHeightStyle.Alignment.Top
+TextEntryKey
+onReconnectClick
+pk
+sourceUnit
+handler
+EditableText
+Reverse
+Slow
+Insertion
+createAsync
+scene
+Reject
+iterator
+freeze
+java.util.Map
+/data/misc/profiles/cur/0
+Overlay
+TextDecoration.None
+ACTION_NEXT_HTML_ELEMENT
+transitionSpec
+OnTertiaryFixed
+insertReorderBarrier
+androidx.view.accessibility.Accessibi...
+SegmentFrequentTick
+initialContent
+kotlin.Array
+ACTION_COLLAPSE
+node
+Min
+Cloneable
+onScanClick
+device
+HideKeyboard
+LabelMediumEmphasized
+androidx.activity.result.contract.ext...
+RESULT_CANCELED
+activity
+primitive
+MICROSECONDS
+fillAlpha
+ASC
+DELETE
+current
+vector
+ACTION_SCROLL_TO_POSITION
+key
+RESOURCE
+animator_duration_scale
+kotlin.Enum.Companion
+profileinstaller_profileWrittenFor_la...
+IsNotPlaced
+creditCardExpirationDate
+defaultExtras
+stateHolder
+ACTION_EXPAND
+WRITE_SKIP_FILE
+store
+kotlin.Float
+kotlin.jvm.internal.ByteCompanionObject
+_next$volatile
+SELECT_RIGHT_CHAR
+Autofill
+rawTitle
+Words
+WEARABLE
+recentDevices
+to
+compressed
+OnFillData
+onPresetSelected
+horizontalScrollAxisRange
+ON_UPGRADE
+dest
+personGivenName
+Disconnecting
+IMMEDIATE
+createdAt
+kotlin.jvm.internal.CharCompanionObject
+android.util.SizeF
+typingSessionController
+ReusedSlotId
+up
+BROKEN
+us
+Hyphens.Unspecified
+Dispatchers.Default
+tryShowContextMenu
+kotlinx.coroutines.flow.defaultConcur...
+java.util.Collection
+CLOSE_HANDLER_CLOSED
+HIDDEN
+PreventUserInput
+bufferEndSegment$volatile
+argSerializers
+InversePrimary
+NOT_IN_STACK
+viewModel
+closeHandler$volatile
+desc
+TypefaceCompatApi31Impl
+autotype_recent_devices_prefs
+PREV_PARAGRAPH
+removeObserver
+destination
+NANOSECONDS
+ON_DESTROY
+consumerIndex$volatile
+VIEW_APPEAR
+abortCreation
+LocalContext
+serialName
+RESULT_ALREADY_INSTALLED
+backing
+androidx.compose.ui.semantics.shapeType
+$this$DisposableEffect
+FontsProvider
+kotlin.jvm.internal.DoubleCompanionOb...
+text/plain
+Replace
+bluetoothScanner
+autotype_selected_script_prefs
+MiddleEllipsis
+TextLayout:initLayout
+Saturation
+PARTIAL
+SPEED_DEMON
+Dispatchers.Main.immediate
+DELETE_PREV_WORD
+Compose:onRemembered
+statusBarsIgnoringVisibility
+REMOVED_TASK
+SrcOut
+ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY
+$this$TopAppBar
+android.intent.extra.PROCESS_TEXT
+type
+LocalView
+statusBars
+Argb8888
+connection
+addChangeCallback
+cont
+Ignored
+Finished
+IsShowingTextSubstitution
+ACTION_ARGUMENT_MOVEMENT_GRANULARITY_INT
+ToggleOn
+android.bluetooth.device.extra.DEVICE
+CONSUMED
+refHolder
+deserializer
+TextClassification
+ShowKeyboard
+ACTION_ARGUMENT_SELECTION_START_INT
+homeViewModel
+Next
+NOT_CROSSED
+ACTION_FOCUS
+android.support.action.semanticAction
+java.lang.Double
+range
+ColorAnimation
+OnSecondaryFixed
+android.bluetooth.device.action.NAME_...
+java.lang.Number
+$this$DelimitedRangesSequence
+DefaultExecutor
+bufferEnd$volatile
+controlState$volatile
+compose:lazy:prefetch:idle_frame
+CornerLarge
+initializer
+android.view.accessibility.extra.DATA...
+LocalTextToolbar
+phoneNumberDevice
+elements
+ENDTHUMB
+strokeAlpha
+URI_MASKABLE
+ON_CREATE
+SelectionEnd
+androidx.graphics.path
+data
+ON_RESUME
+NEXT_PARAGRAPH
+LocalConfiguration
+asyncTraceBegin
+IsDialog
+android.permission.ACCESS_COARSE_LOCA...
+Linearity.None
+LocalUriHandler
+PrimaryFixedDim
+InLayoutBlock
+Inherit
+EmojiCompat.FontRequestEmojiCompatCon...
+SYNCHRONIZED
+PageUp
+%02d:%02d
+SecondaryContainer
+android.bluetooth.device.action.BOND_...
+onDismissSwitchDevice
+LocalHapticFeedback
+TextMotion.Static
+kotlin.jvm.internal.EnumCompanionObject
+RESULT_UNSUPPORTED_ART_VERSION
+ACTION_COPY
+LineHeightStyle.Trim.Both
+TitleMediumEmphasized
+navigationEvent
+Active
+android.widget.TextView
+postalAddress
+kotlin.collections.Iterable
+onResumeClick
+endVelocityVector
+send
+Both
+requestFocus
+WIT
+kotlin.collections.Map.Entry
+ScrollBy
+line
+Screen
+LabelLargeEmphasized
+Int
+CopyText
+BodyMediumEmphasized
+kclass
+leadingIcon
+kotlin.collections.Set
+androidx.activity.result.contract.ext...
+factory
+tappableElement
+LineHeightStyle.Trim.LastLineBottom
+java.util.Iterator
+focusProperties
+Supporting
+Parcelizer
+ON_STOP
+kotlin.CharSequence
+compose:lazy:prefetch:apply
+RESULT_IO_EXCEPTION
+intent
+.path
+personName
+boolean
+SrcAtop
+trimPathOffset
+HeadlineSmallEmphasized
+Popup:
+emit
+LocalWindowInfo
+Marking id:accessibility_action_clickable_span:2131034112 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_0:2131034113 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_1:2131034114 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_10:2131034115 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_11:2131034116 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_12:2131034117 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_13:2131034118 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_14:2131034119 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_15:2131034120 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_16:2131034121 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_17:2131034122 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_18:2131034123 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_19:2131034124 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_2:2131034125 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_20:2131034126 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_21:2131034127 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_22:2131034128 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_23:2131034129 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_24:2131034130 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_25:2131034131 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_26:2131034132 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_27:2131034133 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_28:2131034134 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_29:2131034135 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_3:2131034136 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_30:2131034137 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_31:2131034138 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_4:2131034139 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_5:2131034140 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_6:2131034141 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_7:2131034142 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_8:2131034143 used because it matches string pool constant accessibility
+Marking id:accessibility_custom_action_9:2131034144 used because it matches string pool constant accessibility
+Marking string:state_empty:2131296493 used because it matches string pool constant state
+Marking string:state_off:2131296494 used because it matches string pool constant state
+Marking string:state_on:2131296495 used because it matches string pool constant state
+Marking attr:shortcutMatchRequired:2130772002 used because it matches string pool constant short
+Marking attr:clearTop:2130771973 used because it matches string pool constant clear
+Marking id:title:2131034218 used because it matches string pool constant title
+Marking id:action_container:2131034145 used because it matches string pool constant action
+Marking id:action_divider:2131034146 used because it matches string pool constant action
+Marking id:action_image:2131034147 used because it matches string pool constant action
+Marking id:action_text:2131034148 used because it matches string pool constant action
+Marking id:actions:2131034149 used because it matches string pool constant action
+Marking string:action_bluetooth_settings:2131296265 used because it matches string pool constant action
+Marking string:action_cancel:2131296266 used because it matches string pool constant action
+Marking string:action_delete:2131296267 used because it matches string pool constant action
+Marking string:action_discard:2131296268 used because it matches string pool constant action
+Marking string:action_disconnect:2131296269 used because it matches string pool constant action
+Marking string:action_grant_permissions:2131296270 used because it matches string pool constant action
+Marking string:action_keep_editing:2131296271 used because it matches string pool constant action
+Marking string:action_make_phone_visible:2131296272 used because it matches string pool constant action
+Marking string:action_open_app_settings:2131296273 used because it matches string pool constant action
+Marking string:action_pause:2131296274 used because it matches string pool constant action
+Marking string:action_reconnect:2131296275 used because it matches string pool constant action
+Marking string:action_reconnect_to:2131296276 used because it matches string pool constant action
+Marking string:action_reset_defaults:2131296277 used because it matches string pool constant action
+Marking string:action_restart:2131296278 used because it matches string pool constant action
+Marking string:action_resume:2131296279 used because it matches string pool constant action
+Marking string:action_retry:2131296280 used because it matches string pool constant action
+Marking string:action_save:2131296281 used because it matches string pool constant action
+Marking string:action_scan:2131296282 used because it matches string pool constant action
+Marking string:action_send_test:2131296283 used because it matches string pool constant action
+Marking string:action_start:2131296284 used because it matches string pool constant action
+Marking string:action_start_typing:2131296285 used because it matches string pool constant action
+Marking string:action_stop:2131296286 used because it matches string pool constant action
+Marking string:action_stop_scan:2131296287 used because it matches string pool constant action
+Marking string:action_switch:2131296288 used because it matches string pool constant action
+Marking id:text:2131034215 used because it matches string pool constant text
+Marking id:text2:2131034216 used because it matches string pool constant text
+Marking string:selected:2131296472 used because it matches string pool constant selected
+Marking style:FloatingDialogWindowTheme:2131361795 used because it matches string pool constant Float
+Marking string:permissions_section_bluetooth:2131296450 used because it matches string pool constant permissions
+Marking string:permissions_section_notifications:2131296451 used because it matches string pool constant permissions
+Marking string:permissions_subtitle:2131296452 used because it matches string pool constant permissions
+Marking string:permissions_title:2131296453 used because it matches string pool constant permissions
+Marking layout:ime_base_split_test_activity:2131165185 used because it matches string pool constant ime
+Marking layout:ime_secondary_split_test_activity:2131165186 used because it matches string pool constant ime
+Marking id:accessibility_action_clickable_span:2131034112 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_0:2131034113 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_1:2131034114 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_10:2131034115 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_11:2131034116 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_12:2131034117 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_13:2131034118 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_14:2131034119 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_15:2131034120 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_16:2131034121 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_17:2131034122 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_18:2131034123 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_19:2131034124 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_2:2131034125 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_20:2131034126 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_21:2131034127 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_22:2131034128 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_23:2131034129 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_24:2131034130 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_25:2131034131 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_26:2131034132 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_27:2131034133 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_28:2131034134 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_29:2131034135 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_3:2131034136 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_30:2131034137 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_31:2131034138 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_4:2131034139 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_5:2131034140 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_6:2131034141 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_7:2131034142 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_8:2131034143 used because it matches string pool constant acc
+Marking id:accessibility_custom_action_9:2131034144 used because it matches string pool constant acc
+Marking string:add_device_connecting_status:2131296289 used because it matches string pool constant add
+Marking string:add_device_empty:2131296290 used because it matches string pool constant add
+Marking string:add_device_hint:2131296291 used because it matches string pool constant add
+Marking string:add_device_location_needed:2131296292 used because it matches string pool constant add
+Marking string:add_device_paired_label:2131296293 used because it matches string pool constant add
+Marking string:add_device_pairing_confirm_hint:2131296294 used because it matches string pool constant add
+Marking string:add_device_pairing_status:2131296295 used because it matches string pool constant add
+Marking string:add_device_title:2131296296 used because it matches string pool constant add
+Marking string:add_script_title:2131296297 used because it matches string pool constant add
+Marking string:script_char_count:2131296460 used because it matches string pool constant script
+Marking string:script_content_label:2131296461 used because it matches string pool constant script
+Marking string:script_content_placeholder:2131296462 used because it matches string pool constant script
+Marking string:script_limit_reached:2131296463 used because it matches string pool constant script
+Marking string:script_paste_truncated:2131296464 used because it matches string pool constant script
+Marking string:script_title_label:2131296465 used because it matches string pool constant script
+Marking string:script_title_placeholder:2131296466 used because it matches string pool constant script
+Marking string:script_title_required_error:2131296467 used because it matches string pool constant script
+Marking string:script_unsupported_warning:2131296468 used because it matches string pool constant script
+Marking string:scripts_empty:2131296469 used because it matches string pool constant script
+Marking string:scripts_selected_badge:2131296470 used because it matches string pool constant script
+Marking string:scripts_title:2131296471 used because it matches string pool constant script
+Marking style:TextAppearance_Compat_Notification:2131361796 used because it matches string pool constant Text
+Marking style:TextAppearance_Compat_Notification_Info:2131361797 used because it matches string pool constant Text
+Marking style:TextAppearance_Compat_Notification_Line2:2131361798 used because it matches string pool constant Text
+Marking style:TextAppearance_Compat_Notification_Time:2131361799 used because it matches string pool constant Text
+Marking style:TextAppearance_Compat_Notification_Title:2131361800 used because it matches string pool constant Text
+Marking string:settings_about_section:2131296481 used because it matches string pool constant settings
+Marking string:settings_about_subtitle:2131296482 used because it matches string pool constant settings
+Marking string:settings_keyboard_layout_label:2131296483 used because it matches string pool constant settings
+Marking string:settings_keyboard_layout_value:2131296484 used because it matches string pool constant settings
+Marking string:settings_privacy_body:2131296485 used because it matches string pool constant settings
+Marking string:settings_privacy_section:2131296486 used because it matches string pool constant settings
+Marking string:settings_privacy_subtitle:2131296487 used because it matches string pool constant settings
+Marking string:settings_theme_section:2131296488 used because it matches string pool constant settings
+Marking string:settings_title:2131296489 used because it matches string pool constant settings
+Marking string:settings_typing_section:2131296490 used because it matches string pool constant settings
+Marking string:settings_version:2131296491 used because it matches string pool constant settings
+Marking id:view_tree_disjoint_parent:2131034228 used because it matches string pool constant view
+Marking id:view_tree_lifecycle_owner:2131034229 used because it matches string pool constant view
+Marking id:view_tree_navigation_event_dispatcher_owner:2131034230 used because it matches string pool constant view
+Marking id:view_tree_on_back_pressed_dispatcher_owner:2131034231 used because it matches string pool constant view
+Marking id:view_tree_saved_state_registry_owner:2131034232 used because it matches string pool constant view
+Marking id:view_tree_view_model_store_owner:2131034233 used because it matches string pool constant view
+Marking color:androidx_core_ripple_material_light:2130837504 used because it matches string pool constant android
+Marking color:androidx_core_secondary_text_default_material_light:2130837505 used because it matches string pool constant android
+Marking id:androidx_compose_ui_view_compose_view_context:2131034154 used because it matches string pool constant android
+Marking id:androidx_compose_ui_view_composition_context:2131034155 used because it matches string pool constant android
+Marking id:androidx_window_activity_scope:2131034156 used because it matches string pool constant android
+Marking string:androidx_compose_foundation_autofill:2131296298 used because it matches string pool constant android
+Marking string:androidx_compose_ui_autofill:2131296299 used because it matches string pool constant android
+Marking string:androidx_startup:2131296300 used because it matches string pool constant android
+Marking color:window_background:2130837512 used because it matches string pool constant window
+Marking color:notification_action_color_filter:2130837508 used because it matches string pool constant notification
+Marking color:notification_icon_bg_color:2130837509 used because it matches string pool constant notification
+Marking dimen:notification_action_icon_size:2130903047 used because it matches string pool constant notification
+Marking dimen:notification_action_text_size:2130903048 used because it matches string pool constant notification
+Marking dimen:notification_big_circle_margin:2130903049 used because it matches string pool constant notification
+Marking dimen:notification_content_margin_start:2130903050 used because it matches string pool constant notification
+Marking dimen:notification_large_icon_height:2130903051 used because it matches string pool constant notification
+Marking dimen:notification_large_icon_width:2130903052 used because it matches string pool constant notification
+Marking dimen:notification_main_column_padding_top:2130903053 used because it matches string pool constant notification
+Marking dimen:notification_media_narrow_margin:2130903054 used because it matches string pool constant notification
+Marking dimen:notification_right_icon_size:2130903055 used because it matches string pool constant notification
+Marking dimen:notification_right_side_padding_top:2130903056 used because it matches string pool constant notification
+Marking dimen:notification_small_icon_background_padding:2130903057 used because it matches string pool constant notification
+Marking dimen:notification_small_icon_size_as_large:2130903058 used because it matches string pool constant notification
+Marking dimen:notification_subtext_size:2130903059 used because it matches string pool constant notification
+Marking dimen:notification_top_pad:2130903060 used because it matches string pool constant notification
+Marking dimen:notification_top_pad_large_text:2130903061 used because it matches string pool constant notification
+Marking drawable:notification_action_background:2130968613 used because it matches string pool constant notification
+Marking drawable:notification_bg:2130968614 used because it matches string pool constant notification
+Marking drawable:notification_bg_low:2130968615 used because it matches string pool constant notification
+Marking drawable:notification_bg_low_normal:2130968616 used because it matches string pool constant notification
+Marking drawable:notification_bg_low_pressed:2130968617 used because it matches string pool constant notification
+Marking drawable:notification_bg_normal:2130968618 used because it matches string pool constant notification
+Marking drawable:notification_bg_normal_pressed:2130968619 used because it matches string pool constant notification
+Marking drawable:notification_icon_background:2130968620 used because it matches string pool constant notification
+Marking drawable:notification_oversize_large_icon_bg:2130968621 used because it matches string pool constant notification
+Marking drawable:notification_template_icon_bg:2130968622 used because it matches string pool constant notification
+Marking drawable:notification_template_icon_low_bg:2130968623 used because it matches string pool constant notification
+Marking drawable:notification_tile_bg:2130968624 used because it matches string pool constant notification
+Marking id:notification_background:2131034188 used because it matches string pool constant notification
+Marking id:notification_main_column:2131034189 used because it matches string pool constant notification
+Marking id:notification_main_column_container:2131034190 used because it matches string pool constant notification
+Marking layout:notification_action:2131165187 used because it matches string pool constant notification
+Marking layout:notification_action_tombstone:2131165188 used because it matches string pool constant notification
+Marking layout:notification_template_custom_big:2131165189 used because it matches string pool constant notification
+Marking layout:notification_template_icon_group:2131165190 used because it matches string pool constant notification
+Marking layout:notification_template_part_chronometer:2131165191 used because it matches string pool constant notification
+Marking layout:notification_template_part_time:2131165192 used because it matches string pool constant notification
+Marking string:notification_channel_name:2131296438 used because it matches string pool constant notification
+Marking id:androidx_compose_ui_view_compose_view_context:2131034154 used because it matches string pool constant androidx.compose.
+Marking id:androidx_compose_ui_view_composition_context:2131034155 used because it matches string pool constant androidx.compose.
+Marking string:androidx_compose_foundation_autofill:2131296298 used because it matches string pool constant androidx.compose.
+Marking string:androidx_compose_ui_autofill:2131296299 used because it matches string pool constant androidx.compose.
+Marking string:scripts_empty:2131296469 used because it matches string pool constant scripts
+Marking string:scripts_selected_badge:2131296470 used because it matches string pool constant scripts
+Marking string:scripts_title:2131296471 used because it matches string pool constant scripts
+Marking id:parent_matrix:2131034191 used because it matches string pool constant parent
+Marking id:icon:2131034175 used because it matches string pool constant icon
+Marking id:icon_group:2131034176 used because it matches string pool constant icon
+Marking attr:secondaryActivityAction:2130772000 used because it matches string pool constant second
+Marking attr:secondaryActivityName:2130772001 used because it matches string pool constant second
+Marking string:device_type_audio:2131296333 used because it matches string pool constant device
+Marking string:device_type_computer:2131296334 used because it matches string pool constant device
+Marking string:device_type_desktop:2131296335 used because it matches string pool constant device
+Marking string:device_type_laptop:2131296336 used because it matches string pool constant device
+Marking string:device_type_peripheral:2131296337 used because it matches string pool constant device
+Marking string:device_type_phone:2131296338 used because it matches string pool constant device
+Marking string:device_type_unknown:2131296339 used because it matches string pool constant device
+Marking string:device_type_wearable:2131296340 used because it matches string pool constant device
+Marking attr:activityAction:2130771968 used because it matches string pool constant activity
+Marking attr:activityName:2130771969 used because it matches string pool constant activity
+Marking color:vector_tint_color:2130837510 used because it matches string pool constant vector
+Marking color:vector_tint_theme_color:2130837511 used because it matches string pool constant vector
+Marking string:connection_status_connected_to:2131296325 used because it matches string pool constant connection
+Marking string:connection_status_connecting:2131296326 used because it matches string pool constant connection
+Marking string:connection_status_connecting_to:2131296327 used because it matches string pool constant connection
+Marking string:connection_status_not_connected:2131296328 used because it matches string pool constant connection
+Marking string:connection_status_ready:2131296329 used because it matches string pool constant connection
+Marking string:connection_status_retry_hint:2131296330 used because it matches string pool constant connection
+Marking string:range_end:2131296455 used because it matches string pool constant range
+Marking string:range_start:2131296456 used because it matches string pool constant range
+Marking id:line1:2131034182 used because it matches string pool constant line
+Marking id:line3:2131034183 used because it matches string pool constant line
+@com.shyam.autotypex1:attr/activityAction : reachable=true
+@com.shyam.autotypex1:attr/activityName : reachable=true
+@com.shyam.autotypex1:attr/alpha : reachable=true
+@com.shyam.autotypex1:attr/alwaysExpand : reachable=false
+@com.shyam.autotypex1:attr/animationBackgroundColor : reachable=false
+@com.shyam.autotypex1:attr/clearTop : reachable=true
+@com.shyam.autotypex1:attr/dragRangeMaxRatio : reachable=false
+@com.shyam.autotypex1:attr/dragRangeMinRatio : reachable=false
+@com.shyam.autotypex1:attr/embeddingDividerColor : reachable=false
+@com.shyam.autotypex1:attr/embeddingDividerType : reachable=false
+@com.shyam.autotypex1:attr/embeddingDividerWidthDp : reachable=false
+@com.shyam.autotypex1:attr/finishPrimaryWithPlaceholder : reachable=false
+@com.shyam.autotypex1:attr/finishPrimaryWithSecondary : reachable=false
+@com.shyam.autotypex1:attr/finishSecondaryWithPrimary : reachable=false
+@com.shyam.autotypex1:attr/font : reachable=false
+@com.shyam.autotypex1:attr/fontProviderAuthority : reachable=false
+@com.shyam.autotypex1:attr/fontProviderCerts : reachable=false
+@com.shyam.autotypex1:attr/fontProviderFallbackQuery : reachable=false
+@com.shyam.autotypex1:attr/fontProviderFetchStrategy : reachable=false
+@com.shyam.autotypex1:attr/fontProviderFetchTimeout : reachable=false
+@com.shyam.autotypex1:attr/fontProviderPackage : reachable=false
+@com.shyam.autotypex1:attr/fontProviderQuery : reachable=false
+@com.shyam.autotypex1:attr/fontProviderSystemFontFamily : reachable=false
+@com.shyam.autotypex1:attr/fontStyle : reachable=false
+@com.shyam.autotypex1:attr/fontVariationSettings : reachable=false
+@com.shyam.autotypex1:attr/fontWeight : reachable=false
+@com.shyam.autotypex1:attr/isDraggingToFullscreenAllowed : reachable=false
+@com.shyam.autotypex1:attr/lStar : reachable=true
+@com.shyam.autotypex1:attr/nestedScrollViewStyle : reachable=false
+@com.shyam.autotypex1:attr/placeholderActivityName : reachable=false
+@com.shyam.autotypex1:attr/primaryActivityName : reachable=false
+@com.shyam.autotypex1:attr/queryPatterns : reachable=false
+@com.shyam.autotypex1:attr/secondaryActivityAction : reachable=true
+@com.shyam.autotypex1:attr/secondaryActivityName : reachable=true
+@com.shyam.autotypex1:attr/shortcutMatchRequired : reachable=true
+@com.shyam.autotypex1:attr/splitChangeAnimation : reachable=false
+@com.shyam.autotypex1:attr/splitCloseAnimation : reachable=false
+@com.shyam.autotypex1:attr/splitLayoutDirection : reachable=false
+@com.shyam.autotypex1:attr/splitMaxAspectRatioInLandscape : reachable=false
+@com.shyam.autotypex1:attr/splitMaxAspectRatioInPortrait : reachable=false
+@com.shyam.autotypex1:attr/splitMinHeightDp : reachable=false
+@com.shyam.autotypex1:attr/splitMinSmallestWidthDp : reachable=false
+@com.shyam.autotypex1:attr/splitMinWidthDp : reachable=false
+@com.shyam.autotypex1:attr/splitOpenAnimation : reachable=false
+@com.shyam.autotypex1:attr/splitRatio : reachable=false
+@com.shyam.autotypex1:attr/stickyPlaceholder : reachable=false
+@com.shyam.autotypex1:attr/tag : reachable=false
+@com.shyam.autotypex1:attr/ttcIndex : reachable=false
+@com.shyam.autotypex1:color/androidx_core_ripple_material_light : reachable=true
+@com.shyam.autotypex1:color/androidx_core_secondary_text_default_material_light : reachable=true
+@com.shyam.autotypex1:color/call_notification_answer_color : reachable=false
+@com.shyam.autotypex1:color/call_notification_decline_color : reachable=false
+@com.shyam.autotypex1:color/notification_action_color_filter : reachable=true
+    @com.shyam.autotypex1:color/androidx_core_secondary_text_default_material_light
+@com.shyam.autotypex1:color/notification_icon_bg_color : reachable=true
+@com.shyam.autotypex1:color/vector_tint_color : reachable=true
+@com.shyam.autotypex1:color/vector_tint_theme_color : reachable=true
+@com.shyam.autotypex1:color/window_background : reachable=true
+@com.shyam.autotypex1:dimen/compat_button_inset_horizontal_material : reachable=false
+@com.shyam.autotypex1:dimen/compat_button_inset_vertical_material : reachable=false
+@com.shyam.autotypex1:dimen/compat_button_padding_horizontal_material : reachable=false
+@com.shyam.autotypex1:dimen/compat_button_padding_vertical_material : reachable=false
+@com.shyam.autotypex1:dimen/compat_control_corner_material : reachable=false
+@com.shyam.autotypex1:dimen/compat_notification_large_icon_max_height : reachable=false
+@com.shyam.autotypex1:dimen/compat_notification_large_icon_max_width : reachable=false
+@com.shyam.autotypex1:dimen/notification_action_icon_size : reachable=true
+@com.shyam.autotypex1:dimen/notification_action_text_size : reachable=true
+@com.shyam.autotypex1:dimen/notification_big_circle_margin : reachable=true
+@com.shyam.autotypex1:dimen/notification_content_margin_start : reachable=true
+@com.shyam.autotypex1:dimen/notification_large_icon_height : reachable=true
+@com.shyam.autotypex1:dimen/notification_large_icon_width : reachable=true
+@com.shyam.autotypex1:dimen/notification_main_column_padding_top : reachable=true
+@com.shyam.autotypex1:dimen/notification_media_narrow_margin : reachable=true
+@com.shyam.autotypex1:dimen/notification_right_icon_size : reachable=true
+@com.shyam.autotypex1:dimen/notification_right_side_padding_top : reachable=true
+@com.shyam.autotypex1:dimen/notification_small_icon_background_padding : reachable=true
+@com.shyam.autotypex1:dimen/notification_small_icon_size_as_large : reachable=true
+@com.shyam.autotypex1:dimen/notification_subtext_size : reachable=true
+@com.shyam.autotypex1:dimen/notification_top_pad : reachable=true
+@com.shyam.autotypex1:dimen/notification_top_pad_large_text : reachable=true
+@com.shyam.autotypex1:drawable/$ic_launcher_background__0 : reachable=false
+@com.shyam.autotypex1:drawable/$ic_launcher_background__1 : reachable=false
+@com.shyam.autotypex1:drawable/$ic_launcher_foreground__0 : reachable=false
+@com.shyam.autotypex1:drawable/$ic_launcher_foreground__1 : reachable=false
+@com.shyam.autotypex1:drawable/$ic_launcher_foreground__2 : reachable=false
+@com.shyam.autotypex1:drawable/$ic_launcher_foreground__3 : reachable=false
+@com.shyam.autotypex1:drawable/$ic_launcher_foreground__4 : reachable=false
+@com.shyam.autotypex1:drawable/$ic_launcher_foreground__5 : reachable=false
+@com.shyam.autotypex1:drawable/$ic_launcher_foreground__6 : reachable=false
+@com.shyam.autotypex1:drawable/ic_add : reachable=true
+@com.shyam.autotypex1:drawable/ic_arrow_back : reachable=true
+@com.shyam.autotypex1:drawable/ic_bluetooth : reachable=true
+@com.shyam.autotypex1:drawable/ic_bluetooth_off : reachable=true
+@com.shyam.autotypex1:drawable/ic_call_answer : reachable=false
+@com.shyam.autotypex1:drawable/ic_call_answer_low : reachable=false
+@com.shyam.autotypex1:drawable/ic_call_answer_video : reachable=false
+@com.shyam.autotypex1:drawable/ic_call_answer_video_low : reachable=false
+@com.shyam.autotypex1:drawable/ic_call_decline : reachable=false
+@com.shyam.autotypex1:drawable/ic_call_decline_low : reachable=false
+@com.shyam.autotypex1:drawable/ic_check_circle : reachable=true
+@com.shyam.autotypex1:drawable/ic_code : reachable=true
+@com.shyam.autotypex1:drawable/ic_delete : reachable=true
+@com.shyam.autotypex1:drawable/ic_device_audio : reachable=true
+@com.shyam.autotypex1:drawable/ic_device_desktop : reachable=true
+@com.shyam.autotypex1:drawable/ic_device_laptop : reachable=true
+@com.shyam.autotypex1:drawable/ic_device_peripheral : reachable=true
+@com.shyam.autotypex1:drawable/ic_device_phone : reachable=true
+@com.shyam.autotypex1:drawable/ic_device_wearable : reachable=true
+@com.shyam.autotypex1:drawable/ic_edit : reachable=true
+@com.shyam.autotypex1:drawable/ic_keyboard : reachable=true
+@com.shyam.autotypex1:drawable/ic_launcher_background : reachable=true
+    @com.shyam.autotypex1:drawable/$ic_launcher_background__0
+    @com.shyam.autotypex1:drawable/$ic_launcher_background__1
+@com.shyam.autotypex1:drawable/ic_launcher_foreground : reachable=true
+    @com.shyam.autotypex1:drawable/$ic_launcher_foreground__0
+    @com.shyam.autotypex1:drawable/$ic_launcher_foreground__1
+    @com.shyam.autotypex1:drawable/$ic_launcher_foreground__2
+    @com.shyam.autotypex1:drawable/$ic_launcher_foreground__3
+    @com.shyam.autotypex1:drawable/$ic_launcher_foreground__4
+    @com.shyam.autotypex1:drawable/$ic_launcher_foreground__5
+    @com.shyam.autotypex1:drawable/$ic_launcher_foreground__6
+@com.shyam.autotypex1:drawable/ic_launcher_monochrome : reachable=false
+@com.shyam.autotypex1:drawable/ic_link_off : reachable=true
+@com.shyam.autotypex1:drawable/ic_notification_keyboard : reachable=true
+@com.shyam.autotypex1:drawable/ic_radio_unchecked : reachable=true
+@com.shyam.autotypex1:drawable/ic_settings : reachable=true
+@com.shyam.autotypex1:drawable/notification_action_background : reachable=true
+    @com.shyam.autotypex1:color/androidx_core_ripple_material_light
+    @com.shyam.autotypex1:dimen/compat_button_inset_horizontal_material
+    @com.shyam.autotypex1:dimen/compat_button_inset_vertical_material
+    @com.shyam.autotypex1:dimen/compat_control_corner_material
+    @com.shyam.autotypex1:dimen/compat_button_padding_vertical_material
+    @com.shyam.autotypex1:dimen/compat_button_padding_horizontal_material
+@com.shyam.autotypex1:drawable/notification_bg : reachable=true
+    @com.shyam.autotypex1:drawable/notification_bg_normal_pressed
+    @com.shyam.autotypex1:drawable/notification_bg_normal
+@com.shyam.autotypex1:drawable/notification_bg_low : reachable=true
+    @com.shyam.autotypex1:drawable/notification_bg_low_pressed
+    @com.shyam.autotypex1:drawable/notification_bg_low_normal
+@com.shyam.autotypex1:drawable/notification_bg_low_normal : reachable=true
+@com.shyam.autotypex1:drawable/notification_bg_low_pressed : reachable=true
+@com.shyam.autotypex1:drawable/notification_bg_normal : reachable=true
+@com.shyam.autotypex1:drawable/notification_bg_normal_pressed : reachable=true
+@com.shyam.autotypex1:drawable/notification_icon_background : reachable=true
+    @com.shyam.autotypex1:color/notification_icon_bg_color
+@com.shyam.autotypex1:drawable/notification_oversize_large_icon_bg : reachable=true
+@com.shyam.autotypex1:drawable/notification_template_icon_bg : reachable=true
+@com.shyam.autotypex1:drawable/notification_template_icon_low_bg : reachable=true
+@com.shyam.autotypex1:drawable/notification_tile_bg : reachable=true
+    @com.shyam.autotypex1:drawable/notify_panel_notification_icon_bg
+@com.shyam.autotypex1:drawable/notify_panel_notification_icon_bg : reachable=false
+@com.shyam.autotypex1:id/accessibility_action_clickable_span : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_0 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_1 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_10 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_11 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_12 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_13 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_14 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_15 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_16 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_17 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_18 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_19 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_2 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_20 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_21 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_22 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_23 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_24 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_25 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_26 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_27 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_28 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_29 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_3 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_30 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_31 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_4 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_5 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_6 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_7 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_8 : reachable=true
+@com.shyam.autotypex1:id/accessibility_custom_action_9 : reachable=true
+@com.shyam.autotypex1:id/action_container : reachable=true
+@com.shyam.autotypex1:id/action_divider : reachable=true
+@com.shyam.autotypex1:id/action_image : reachable=true
+@com.shyam.autotypex1:id/action_text : reachable=true
+@com.shyam.autotypex1:id/actions : reachable=true
+@com.shyam.autotypex1:id/adjacent : reachable=false
+@com.shyam.autotypex1:id/always : reachable=false
+@com.shyam.autotypex1:id/alwaysAllow : reachable=false
+@com.shyam.autotypex1:id/alwaysDisallow : reachable=false
+@com.shyam.autotypex1:id/androidx_compose_ui_view_compose_view_context : reachable=true
+@com.shyam.autotypex1:id/androidx_compose_ui_view_composition_context : reachable=true
+@com.shyam.autotypex1:id/androidx_window_activity_scope : reachable=true
+@com.shyam.autotypex1:id/async : reachable=false
+@com.shyam.autotypex1:id/auto_clear_focus_behavior_tag : reachable=true
+@com.shyam.autotypex1:id/blocking : reachable=false
+@com.shyam.autotypex1:id/bottomToTop : reachable=false
+@com.shyam.autotypex1:id/chronometer : reachable=false
+@com.shyam.autotypex1:id/compose_prefetch_scheduler : reachable=true
+@com.shyam.autotypex1:id/compose_view_saveable_id_tag : reachable=true
+@com.shyam.autotypex1:id/consume_window_insets_tag : reachable=true
+@com.shyam.autotypex1:id/dialog_button : reachable=false
+@com.shyam.autotypex1:id/draggable : reachable=false
+@com.shyam.autotypex1:id/edit_text_id : reachable=false
+@com.shyam.autotypex1:id/fixed : reachable=false
+@com.shyam.autotypex1:id/forever : reachable=false
+@com.shyam.autotypex1:id/ghost_view : reachable=false
+@com.shyam.autotypex1:id/ghost_view_holder : reachable=false
+@com.shyam.autotypex1:id/hide_graphics_layer_in_inspector_tag : reachable=true
+@com.shyam.autotypex1:id/hide_ime_id : reachable=false
+@com.shyam.autotypex1:id/hide_in_inspector_tag : reachable=true
+@com.shyam.autotypex1:id/icon : reachable=true
+@com.shyam.autotypex1:id/icon_group : reachable=true
+@com.shyam.autotypex1:id/info : reachable=false
+@com.shyam.autotypex1:id/inspection_slot_table_set : reachable=true
+@com.shyam.autotypex1:id/is_pooling_container_tag : reachable=true
+@com.shyam.autotypex1:id/italic : reachable=false
+@com.shyam.autotypex1:id/jumpCut : reachable=false
+@com.shyam.autotypex1:id/line1 : reachable=true
+@com.shyam.autotypex1:id/line3 : reachable=true
+@com.shyam.autotypex1:id/locale : reachable=false
+@com.shyam.autotypex1:id/ltr : reachable=false
+@com.shyam.autotypex1:id/never : reachable=false
+@com.shyam.autotypex1:id/normal : reachable=false
+@com.shyam.autotypex1:id/notification_background : reachable=true
+@com.shyam.autotypex1:id/notification_main_column : reachable=true
+@com.shyam.autotypex1:id/notification_main_column_container : reachable=true
+@com.shyam.autotypex1:id/parent_matrix : reachable=true
+@com.shyam.autotypex1:id/pooling_container_listener_holder_tag : reachable=true
+@com.shyam.autotypex1:id/report_drawn : reachable=true
+@com.shyam.autotypex1:id/right_icon : reachable=false
+@com.shyam.autotypex1:id/right_side : reachable=false
+@com.shyam.autotypex1:id/rtl : reachable=false
+@com.shyam.autotypex1:id/save_non_transition_alpha : reachable=false
+@com.shyam.autotypex1:id/save_overlay_view : reachable=false
+@com.shyam.autotypex1:id/systemDefault : reachable=false
+@com.shyam.autotypex1:id/tag_accessibility_actions : reachable=true
+@com.shyam.autotypex1:id/tag_accessibility_clickable_spans : reachable=true
+@com.shyam.autotypex1:id/tag_accessibility_heading : reachable=false
+@com.shyam.autotypex1:id/tag_accessibility_pane_title : reachable=false
+@com.shyam.autotypex1:id/tag_compat_insets_dispatch : reachable=true
+@com.shyam.autotypex1:id/tag_on_apply_window_listener : reachable=true
+@com.shyam.autotypex1:id/tag_on_receive_content_listener : reachable=false
+@com.shyam.autotypex1:id/tag_on_receive_content_mime_types : reachable=false
+@com.shyam.autotypex1:id/tag_screen_reader_focusable : reachable=false
+@com.shyam.autotypex1:id/tag_state_description : reachable=true
+@com.shyam.autotypex1:id/tag_system_bar_state_monitor : reachable=true
+@com.shyam.autotypex1:id/tag_transition_group : reachable=false
+@com.shyam.autotypex1:id/tag_unhandled_key_event_manager : reachable=false
+@com.shyam.autotypex1:id/tag_unhandled_key_listeners : reachable=false
+@com.shyam.autotypex1:id/tag_window_insets_animation_callback : reachable=true
+@com.shyam.autotypex1:id/text : reachable=true
+@com.shyam.autotypex1:id/text2 : reachable=true
+@com.shyam.autotypex1:id/time : reachable=false
+@com.shyam.autotypex1:id/title : reachable=true
+@com.shyam.autotypex1:id/topToBottom : reachable=false
+@com.shyam.autotypex1:id/transition_clip : reachable=false
+@com.shyam.autotypex1:id/transition_current_scene : reachable=false
+@com.shyam.autotypex1:id/transition_image_transform : reachable=false
+@com.shyam.autotypex1:id/transition_layout_save : reachable=false
+@com.shyam.autotypex1:id/transition_pause_alpha : reachable=false
+@com.shyam.autotypex1:id/transition_position : reachable=false
+@com.shyam.autotypex1:id/transition_scene_layoutid_cache : reachable=false
+@com.shyam.autotypex1:id/transition_transform : reachable=false
+@com.shyam.autotypex1:id/view_tree_disjoint_parent : reachable=true
+@com.shyam.autotypex1:id/view_tree_lifecycle_owner : reachable=true
+@com.shyam.autotypex1:id/view_tree_navigation_event_dispatcher_owner : reachable=true
+@com.shyam.autotypex1:id/view_tree_on_back_pressed_dispatcher_owner : reachable=true
+@com.shyam.autotypex1:id/view_tree_saved_state_registry_owner : reachable=true
+@com.shyam.autotypex1:id/view_tree_view_model_store_owner : reachable=true
+@com.shyam.autotypex1:id/wrapped_composition_tag : reachable=true
+@com.shyam.autotypex1:integer/m3c_window_layout_in_display_cutout_mode : reachable=false
+@com.shyam.autotypex1:integer/status_bar_notification_info_maxnum : reachable=false
+@com.shyam.autotypex1:layout/custom_dialog : reachable=false
+@com.shyam.autotypex1:layout/ime_base_split_test_activity : reachable=true
+@com.shyam.autotypex1:layout/ime_secondary_split_test_activity : reachable=true
+@com.shyam.autotypex1:layout/notification_action : reachable=true
+    @com.shyam.autotypex1:style/Widget_Compat_NotificationActionContainer
+    @com.shyam.autotypex1:dimen/notification_action_icon_size
+    @com.shyam.autotypex1:style/Widget_Compat_NotificationActionText
+@com.shyam.autotypex1:layout/notification_action_tombstone : reachable=true
+    @com.shyam.autotypex1:style/Widget_Compat_NotificationActionContainer
+    @com.shyam.autotypex1:dimen/notification_action_icon_size
+    @com.shyam.autotypex1:style/Widget_Compat_NotificationActionText
+@com.shyam.autotypex1:layout/notification_template_custom_big : reachable=true
+    @com.shyam.autotypex1:layout/notification_template_icon_group
+    @com.shyam.autotypex1:dimen/notification_large_icon_width
+    @com.shyam.autotypex1:dimen/notification_large_icon_height
+    @com.shyam.autotypex1:dimen/notification_right_side_padding_top
+    @com.shyam.autotypex1:layout/notification_template_part_time
+    @com.shyam.autotypex1:layout/notification_template_part_chronometer
+    @com.shyam.autotypex1:style/TextAppearance_Compat_Notification_Info
+@com.shyam.autotypex1:layout/notification_template_icon_group : reachable=true
+    @com.shyam.autotypex1:dimen/notification_large_icon_width
+    @com.shyam.autotypex1:dimen/notification_large_icon_height
+    @com.shyam.autotypex1:dimen/notification_big_circle_margin
+    @com.shyam.autotypex1:dimen/notification_right_icon_size
+@com.shyam.autotypex1:layout/notification_template_part_chronometer : reachable=true
+    @com.shyam.autotypex1:style/TextAppearance_Compat_Notification_Time
+@com.shyam.autotypex1:layout/notification_template_part_time : reachable=true
+    @com.shyam.autotypex1:style/TextAppearance_Compat_Notification_Time
+@com.shyam.autotypex1:mipmap/ic_launcher : reachable=true
+    @com.shyam.autotypex1:drawable/ic_launcher_background
+    @com.shyam.autotypex1:drawable/ic_launcher_foreground
+    @com.shyam.autotypex1:drawable/ic_launcher_monochrome
+@com.shyam.autotypex1:mipmap/ic_launcher_round : reachable=true
+    @com.shyam.autotypex1:drawable/ic_launcher_background
+    @com.shyam.autotypex1:drawable/ic_launcher_foreground
+    @com.shyam.autotypex1:drawable/ic_launcher_monochrome
+@com.shyam.autotypex1:string/about_app_name : reachable=true
+@com.shyam.autotypex1:string/about_description : reachable=true
+@com.shyam.autotypex1:string/about_feature_devices : reachable=true
+@com.shyam.autotypex1:string/about_feature_hid : reachable=true
+@com.shyam.autotypex1:string/about_feature_progress : reachable=true
+@com.shyam.autotypex1:string/about_feature_scripts : reachable=true
+@com.shyam.autotypex1:string/about_feature_settings : reachable=true
+@com.shyam.autotypex1:string/about_feature_typing : reachable=true
+@com.shyam.autotypex1:string/about_features_title : reachable=true
+@com.shyam.autotypex1:string/action_bluetooth_settings : reachable=true
+@com.shyam.autotypex1:string/action_cancel : reachable=true
+@com.shyam.autotypex1:string/action_delete : reachable=true
+@com.shyam.autotypex1:string/action_discard : reachable=true
+@com.shyam.autotypex1:string/action_disconnect : reachable=true
+@com.shyam.autotypex1:string/action_grant_permissions : reachable=true
+@com.shyam.autotypex1:string/action_keep_editing : reachable=true
+@com.shyam.autotypex1:string/action_make_phone_visible : reachable=true
+@com.shyam.autotypex1:string/action_open_app_settings : reachable=true
+@com.shyam.autotypex1:string/action_pause : reachable=true
+@com.shyam.autotypex1:string/action_reconnect : reachable=true
+@com.shyam.autotypex1:string/action_reconnect_to : reachable=true
+@com.shyam.autotypex1:string/action_reset_defaults : reachable=true
+@com.shyam.autotypex1:string/action_restart : reachable=true
+@com.shyam.autotypex1:string/action_resume : reachable=true
+@com.shyam.autotypex1:string/action_retry : reachable=true
+@com.shyam.autotypex1:string/action_save : reachable=true
+@com.shyam.autotypex1:string/action_scan : reachable=true
+@com.shyam.autotypex1:string/action_send_test : reachable=true
+@com.shyam.autotypex1:string/action_start : reachable=true
+@com.shyam.autotypex1:string/action_start_typing : reachable=true
+@com.shyam.autotypex1:string/action_stop : reachable=true
+@com.shyam.autotypex1:string/action_stop_scan : reachable=true
+@com.shyam.autotypex1:string/action_switch : reachable=true
+@com.shyam.autotypex1:string/add_device_connecting_status : reachable=true
+@com.shyam.autotypex1:string/add_device_empty : reachable=true
+@com.shyam.autotypex1:string/add_device_hint : reachable=true
+@com.shyam.autotypex1:string/add_device_location_needed : reachable=true
+@com.shyam.autotypex1:string/add_device_paired_label : reachable=true
+@com.shyam.autotypex1:string/add_device_pairing_confirm_hint : reachable=true
+@com.shyam.autotypex1:string/add_device_pairing_status : reachable=true
+@com.shyam.autotypex1:string/add_device_title : reachable=true
+@com.shyam.autotypex1:string/add_script_title : reachable=true
+@com.shyam.autotypex1:string/androidx_compose_foundation_autofill : reachable=true
+@com.shyam.autotypex1:string/androidx_compose_ui_autofill : reachable=true
+@com.shyam.autotypex1:string/androidx_startup : reachable=true
+@com.shyam.autotypex1:string/app_name : reachable=true
+@com.shyam.autotypex1:string/app_subtitle : reachable=true
+@com.shyam.autotypex1:string/app_title_header : reachable=true
+@com.shyam.autotypex1:string/call_notification_answer_action : reachable=false
+@com.shyam.autotypex1:string/call_notification_answer_video_action : reachable=false
+@com.shyam.autotypex1:string/call_notification_decline_action : reachable=false
+@com.shyam.autotypex1:string/call_notification_hang_up_action : reachable=false
+@com.shyam.autotypex1:string/call_notification_incoming_text : reachable=false
+@com.shyam.autotypex1:string/call_notification_ongoing_text : reachable=false
+@com.shyam.autotypex1:string/call_notification_screening_text : reachable=false
+@com.shyam.autotypex1:string/cd_add_script : reachable=true
+@com.shyam.autotypex1:string/cd_app_logo : reachable=true
+@com.shyam.autotypex1:string/cd_back : reachable=true
+@com.shyam.autotypex1:string/cd_bluetooth_off : reachable=true
+@com.shyam.autotypex1:string/cd_bluetooth_on : reachable=true
+@com.shyam.autotypex1:string/cd_connection_status : reachable=true
+@com.shyam.autotypex1:string/cd_delete_script : reachable=true
+@com.shyam.autotypex1:string/cd_edit_script : reachable=true
+@com.shyam.autotypex1:string/cd_permission_granted : reachable=true
+@com.shyam.autotypex1:string/cd_permission_missing : reachable=true
+@com.shyam.autotypex1:string/cd_remove_recent_device : reachable=true
+@com.shyam.autotypex1:string/cd_settings : reachable=true
+@com.shyam.autotypex1:string/close_drawer : reachable=false
+@com.shyam.autotypex1:string/close_sheet : reachable=false
+@com.shyam.autotypex1:string/connection_status_connected_to : reachable=true
+@com.shyam.autotypex1:string/connection_status_connecting : reachable=true
+@com.shyam.autotypex1:string/connection_status_connecting_to : reachable=true
+@com.shyam.autotypex1:string/connection_status_not_connected : reachable=true
+@com.shyam.autotypex1:string/connection_status_ready : reachable=true
+@com.shyam.autotypex1:string/connection_status_retry_hint : reachable=true
+@com.shyam.autotypex1:string/default_error_message : reachable=true
+@com.shyam.autotypex1:string/default_popup_window_title : reachable=true
+@com.shyam.autotypex1:string/device_type_audio : reachable=true
+@com.shyam.autotypex1:string/device_type_computer : reachable=true
+@com.shyam.autotypex1:string/device_type_desktop : reachable=true
+@com.shyam.autotypex1:string/device_type_laptop : reachable=true
+@com.shyam.autotypex1:string/device_type_peripheral : reachable=true
+@com.shyam.autotypex1:string/device_type_phone : reachable=true
+@com.shyam.autotypex1:string/device_type_unknown : reachable=true
+@com.shyam.autotypex1:string/device_type_wearable : reachable=true
+@com.shyam.autotypex1:string/dialog_delete_device_message : reachable=true
+@com.shyam.autotypex1:string/dialog_delete_device_title : reachable=true
+@com.shyam.autotypex1:string/dialog_delete_script_message : reachable=true
+@com.shyam.autotypex1:string/dialog_delete_script_title : reachable=true
+@com.shyam.autotypex1:string/dialog_discard_message : reachable=true
+@com.shyam.autotypex1:string/dialog_discard_title : reachable=true
+@com.shyam.autotypex1:string/dialog_switch_device_message : reachable=true
+@com.shyam.autotypex1:string/dialog_switch_device_title : reachable=true
+@com.shyam.autotypex1:string/dropdown_menu : reachable=false
+@com.shyam.autotypex1:string/edit_script_title : reachable=true
+@com.shyam.autotypex1:string/hid_initialization_failed_description : reachable=true
+@com.shyam.autotypex1:string/hid_initialization_failed_notification : reachable=true
+@com.shyam.autotypex1:string/hid_initialization_failed_title : reachable=true
+@com.shyam.autotypex1:string/hid_unsupported_description : reachable=true
+@com.shyam.autotypex1:string/hid_unsupported_notification : reachable=true
+@com.shyam.autotypex1:string/hid_unsupported_title : reachable=true
+@com.shyam.autotypex1:string/home_add_device_subtitle : reachable=true
+@com.shyam.autotypex1:string/home_add_device_title : reachable=true
+@com.shyam.autotypex1:string/home_recent_devices_empty : reachable=true
+@com.shyam.autotypex1:string/home_recent_devices_title : reachable=true
+@com.shyam.autotypex1:string/home_scripts_loading : reachable=true
+@com.shyam.autotypex1:string/home_scripts_subtitle : reachable=true
+@com.shyam.autotypex1:string/home_scripts_title : reachable=true
+@com.shyam.autotypex1:string/home_test_sent : reachable=false
+@com.shyam.autotypex1:string/home_typing_session_subtitle_connected : reachable=true
+@com.shyam.autotypex1:string/home_typing_session_subtitle_disconnected : reachable=true
+@com.shyam.autotypex1:string/home_typing_session_title : reachable=true
+@com.shyam.autotypex1:string/in_progress : reachable=true
+@com.shyam.autotypex1:string/indeterminate : reachable=true
+@com.shyam.autotypex1:string/m3c_bottom_sheet_collapse_description : reachable=false
+@com.shyam.autotypex1:string/m3c_bottom_sheet_dismiss_description : reachable=false
+@com.shyam.autotypex1:string/m3c_bottom_sheet_drag_handle_description : reachable=false
+@com.shyam.autotypex1:string/m3c_bottom_sheet_expand_description : reachable=false
+@com.shyam.autotypex1:string/m3c_bottom_sheet_pane_title : reachable=false
+@com.shyam.autotypex1:string/m3c_date_input_headline : reachable=false
+@com.shyam.autotypex1:string/m3c_date_input_headline_description : reachable=false
+@com.shyam.autotypex1:string/m3c_date_input_invalid_for_pattern : reachable=false
+@com.shyam.autotypex1:string/m3c_date_input_invalid_not_allowed : reachable=false
+@com.shyam.autotypex1:string/m3c_date_input_invalid_year_range : reachable=false
+@com.shyam.autotypex1:string/m3c_date_input_label : reachable=false
+@com.shyam.autotypex1:string/m3c_date_input_no_input_description : reachable=false
+@com.shyam.autotypex1:string/m3c_date_input_title : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_headline : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_headline_description : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_navigate_to_year_description : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_no_selection_description : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_scroll_to_earlier_years : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_scroll_to_later_years : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_switch_to_calendar_mode : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_switch_to_day_selection : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_switch_to_input_mode : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_switch_to_next_month : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_switch_to_previous_month : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_switch_to_year_selection : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_title : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_today_description : reachable=false
+@com.shyam.autotypex1:string/m3c_date_picker_year_picker_pane_title : reachable=false
+@com.shyam.autotypex1:string/m3c_date_range_input_invalid_range_input : reachable=false
+@com.shyam.autotypex1:string/m3c_date_range_input_title : reachable=false
+@com.shyam.autotypex1:string/m3c_date_range_picker_day_in_range : reachable=false
+@com.shyam.autotypex1:string/m3c_date_range_picker_end_headline : reachable=false
+@com.shyam.autotypex1:string/m3c_date_range_picker_scroll_to_next_month : reachable=false
+@com.shyam.autotypex1:string/m3c_date_range_picker_scroll_to_previous_month : reachable=false
+@com.shyam.autotypex1:string/m3c_date_range_picker_start_headline : reachable=false
+@com.shyam.autotypex1:string/m3c_date_range_picker_title : reachable=false
+@com.shyam.autotypex1:string/m3c_dialog : reachable=true
+@com.shyam.autotypex1:string/m3c_dropdown_menu_collapsed : reachable=false
+@com.shyam.autotypex1:string/m3c_dropdown_menu_expanded : reachable=false
+@com.shyam.autotypex1:string/m3c_dropdown_menu_toggle : reachable=false
+@com.shyam.autotypex1:string/m3c_floating_toolbar_collapse : reachable=false
+@com.shyam.autotypex1:string/m3c_floating_toolbar_expand : reachable=false
+@com.shyam.autotypex1:string/m3c_search_bar_search : reachable=false
+@com.shyam.autotypex1:string/m3c_snackbar_dismiss : reachable=false
+@com.shyam.autotypex1:string/m3c_snackbar_pane_title : reachable=true
+@com.shyam.autotypex1:string/m3c_suggestions_available : reachable=false
+@com.shyam.autotypex1:string/m3c_time_input_dialog_title : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_am : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_dialog_title : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_hour : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_hour_24h_suffix : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_hour_selection : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_hour_suffix : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_hour_text_field : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_minute : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_minute_selection : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_minute_suffix : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_minute_text_field : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_period_toggle_description : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_pm : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_toggle_keyboard : reachable=false
+@com.shyam.autotypex1:string/m3c_time_picker_toggle_touch : reachable=false
+@com.shyam.autotypex1:string/m3c_tooltip_long_press_label : reachable=false
+@com.shyam.autotypex1:string/m3c_tooltip_pane_description : reachable=false
+@com.shyam.autotypex1:string/m3c_wide_navigation_rail_close_rail : reachable=false
+@com.shyam.autotypex1:string/m3c_wide_navigation_rail_pane_title : reachable=false
+@com.shyam.autotypex1:string/navigation_menu : reachable=false
+@com.shyam.autotypex1:string/not_selected : reachable=true
+@com.shyam.autotypex1:string/notification_channel_name : reachable=true
+@com.shyam.autotypex1:string/permission_bluetooth_advertise_rationale : reachable=true
+@com.shyam.autotypex1:string/permission_bluetooth_advertise_title : reachable=true
+@com.shyam.autotypex1:string/permission_bluetooth_connect_rationale : reachable=true
+@com.shyam.autotypex1:string/permission_bluetooth_connect_title : reachable=true
+@com.shyam.autotypex1:string/permission_bluetooth_scan_rationale : reachable=true
+@com.shyam.autotypex1:string/permission_bluetooth_scan_title : reachable=true
+@com.shyam.autotypex1:string/permission_notifications_rationale : reachable=true
+@com.shyam.autotypex1:string/permission_notifications_title : reachable=true
+@com.shyam.autotypex1:string/permission_status_granted : reachable=true
+@com.shyam.autotypex1:string/permission_status_optional : reachable=true
+@com.shyam.autotypex1:string/permission_status_required : reachable=true
+@com.shyam.autotypex1:string/permissions_section_bluetooth : reachable=true
+@com.shyam.autotypex1:string/permissions_section_notifications : reachable=true
+@com.shyam.autotypex1:string/permissions_subtitle : reachable=true
+@com.shyam.autotypex1:string/permissions_title : reachable=true
+@com.shyam.autotypex1:string/preset_custom : reachable=true
+@com.shyam.autotypex1:string/range_end : reachable=true
+@com.shyam.autotypex1:string/range_start : reachable=true
+@com.shyam.autotypex1:string/recent_status_connected : reachable=true
+@com.shyam.autotypex1:string/recent_status_connecting : reachable=true
+@com.shyam.autotypex1:string/recent_status_tap_to_connect : reachable=true
+@com.shyam.autotypex1:string/script_char_count : reachable=true
+@com.shyam.autotypex1:string/script_content_label : reachable=true
+@com.shyam.autotypex1:string/script_content_placeholder : reachable=true
+@com.shyam.autotypex1:string/script_limit_reached : reachable=true
+@com.shyam.autotypex1:string/script_paste_truncated : reachable=true
+@com.shyam.autotypex1:string/script_title_label : reachable=true
+@com.shyam.autotypex1:string/script_title_placeholder : reachable=true
+@com.shyam.autotypex1:string/script_title_required_error : reachable=true
+@com.shyam.autotypex1:string/script_unsupported_warning : reachable=true
+@com.shyam.autotypex1:string/scripts_empty : reachable=true
+@com.shyam.autotypex1:string/scripts_selected_badge : reachable=true
+@com.shyam.autotypex1:string/scripts_title : reachable=true
+@com.shyam.autotypex1:string/selected : reachable=true
+@com.shyam.autotypex1:string/setting_burst_variation : reachable=true
+@com.shyam.autotypex1:string/setting_correction_pause : reachable=true
+@com.shyam.autotypex1:string/setting_punctuation_multiplier : reachable=true
+@com.shyam.autotypex1:string/setting_speed_wpm : reachable=true
+@com.shyam.autotypex1:string/setting_thinking_pause_prob : reachable=true
+@com.shyam.autotypex1:string/setting_timing_jitter : reachable=true
+@com.shyam.autotypex1:string/setting_typo_rate : reachable=true
+@com.shyam.autotypex1:string/setting_word_boundary_delay : reachable=true
+@com.shyam.autotypex1:string/settings_about_section : reachable=true
+@com.shyam.autotypex1:string/settings_about_subtitle : reachable=true
+@com.shyam.autotypex1:string/settings_keyboard_layout_label : reachable=true
+@com.shyam.autotypex1:string/settings_keyboard_layout_value : reachable=true
+@com.shyam.autotypex1:string/settings_privacy_body : reachable=true
+@com.shyam.autotypex1:string/settings_privacy_section : reachable=true
+@com.shyam.autotypex1:string/settings_privacy_subtitle : reachable=true
+@com.shyam.autotypex1:string/settings_theme_section : reachable=true
+@com.shyam.autotypex1:string/settings_title : reachable=true
+@com.shyam.autotypex1:string/settings_typing_section : reachable=true
+@com.shyam.autotypex1:string/settings_version : reachable=true
+@com.shyam.autotypex1:string/snackbar_pane_title : reachable=false
+@com.shyam.autotypex1:string/state_empty : reachable=true
+@com.shyam.autotypex1:string/state_off : reachable=true
+@com.shyam.autotypex1:string/state_on : reachable=true
+@com.shyam.autotypex1:string/status_bar_notification_info_overflow : reachable=false
+@com.shyam.autotypex1:string/status_bluetooth_off : reachable=true
+@com.shyam.autotypex1:string/status_connected : reachable=true
+@com.shyam.autotypex1:string/status_connecting : reachable=true
+@com.shyam.autotypex1:string/status_disconnecting : reachable=true
+@com.shyam.autotypex1:string/status_pairing : reachable=true
+@com.shyam.autotypex1:string/status_preparing : reachable=true
+@com.shyam.autotypex1:string/status_ready : reachable=true
+@com.shyam.autotypex1:string/switch_role : reachable=true
+@com.shyam.autotypex1:string/tab : reachable=true
+@com.shyam.autotypex1:string/template_percent : reachable=true
+@com.shyam.autotypex1:string/theme_dark : reachable=true
+@com.shyam.autotypex1:string/theme_light : reachable=true
+@com.shyam.autotypex1:string/theme_system : reachable=true
+@com.shyam.autotypex1:string/tooltip_description : reachable=false
+@com.shyam.autotypex1:string/tooltip_label : reachable=false
+@com.shyam.autotypex1:string/typing_different_device_restart_only : reachable=true
+@com.shyam.autotypex1:string/typing_local_acceptance_note : reachable=true
+@com.shyam.autotypex1:string/typing_progress : reachable=true
+@com.shyam.autotypex1:string/typing_resume_warning : reachable=true
+@com.shyam.autotypex1:string/typing_session_device_label : reachable=true
+@com.shyam.autotypex1:string/typing_session_missing_both : reachable=true
+@com.shyam.autotypex1:string/typing_session_missing_device : reachable=true
+@com.shyam.autotypex1:string/typing_session_missing_script : reachable=true
+@com.shyam.autotypex1:string/typing_session_script_label : reachable=true
+@com.shyam.autotypex1:string/typing_session_title : reachable=true
+@com.shyam.autotypex1:string/typing_status_completed : reachable=true
+@com.shyam.autotypex1:string/typing_status_paused : reachable=true
+@com.shyam.autotypex1:string/typing_status_paused_link_lost : reachable=true
+@com.shyam.autotypex1:string/typing_status_starting : reachable=true
+@com.shyam.autotypex1:string/typing_status_stopped : reachable=true
+@com.shyam.autotypex1:string/typing_status_typing : reachable=true
+@com.shyam.autotypex1:style/DialogWindowTheme : reachable=true
+@com.shyam.autotypex1:style/EdgeToEdgeFloatingDialogTheme : reachable=false
+    @com.shyam.autotypex1:integer/m3c_window_layout_in_display_cutout_mode
+@com.shyam.autotypex1:style/EdgeToEdgeFloatingDialogWindowTheme : reachable=false
+    @com.shyam.autotypex1:style/EdgeToEdgeFloatingDialogTheme
+@com.shyam.autotypex1:style/FloatingDialogWindowTheme : reachable=true
+@com.shyam.autotypex1:style/TextAppearance_Compat_Notification : reachable=true
+@com.shyam.autotypex1:style/TextAppearance_Compat_Notification_Info : reachable=true
+@com.shyam.autotypex1:style/TextAppearance_Compat_Notification_Line2 : reachable=true
+    @com.shyam.autotypex1:style/TextAppearance_Compat_Notification_Info
+@com.shyam.autotypex1:style/TextAppearance_Compat_Notification_Time : reachable=true
+@com.shyam.autotypex1:style/TextAppearance_Compat_Notification_Title : reachable=true
+@com.shyam.autotypex1:style/Theme_AutoTypeX1 : reachable=true
+    @com.shyam.autotypex1:color/window_background
+@com.shyam.autotypex1:style/Widget_Compat_NotificationActionContainer : reachable=false
+    @com.shyam.autotypex1:drawable/notification_action_background
+@com.shyam.autotypex1:style/Widget_Compat_NotificationActionText : reachable=false
+    @com.shyam.autotypex1:color/androidx_core_secondary_text_default_material_light
+    @com.shyam.autotypex1:dimen/notification_action_text_size
+
+The root reachable resources are:
+ attr:activityAction:2130771968
+ attr:activityName:2130771969
+ attr:alpha:2130771970
+ attr:clearTop:2130771973
+ attr:lStar:2130771995
+ attr:secondaryActivityAction:2130772000
+ attr:secondaryActivityName:2130772001
+ attr:shortcutMatchRequired:2130772002
+ color:androidx_core_ripple_material_light:2130837504
+ color:androidx_core_secondary_text_default_material_light:2130837505
+ color:notification_action_color_filter:2130837508
+ color:notification_icon_bg_color:2130837509
+ color:vector_tint_color:2130837510
+ color:vector_tint_theme_color:2130837511
+ color:window_background:2130837512
+ dimen:notification_action_icon_size:2130903047
+ dimen:notification_action_text_size:2130903048
+ dimen:notification_big_circle_margin:2130903049
+ dimen:notification_content_margin_start:2130903050
+ dimen:notification_large_icon_height:2130903051
+ dimen:notification_large_icon_width:2130903052
+ dimen:notification_main_column_padding_top:2130903053
+ dimen:notification_media_narrow_margin:2130903054
+ dimen:notification_right_icon_size:2130903055
+ dimen:notification_right_side_padding_top:2130903056
+ dimen:notification_small_icon_background_padding:2130903057
+ dimen:notification_small_icon_size_as_large:2130903058
+ dimen:notification_subtext_size:2130903059
+ dimen:notification_top_pad:2130903060
+ dimen:notification_top_pad_large_text:2130903061
+ drawable:ic_add:2130968585
+ drawable:ic_arrow_back:2130968586
+ drawable:ic_bluetooth:2130968587
+ drawable:ic_bluetooth_off:2130968588
+ drawable:ic_check_circle:2130968595
+ drawable:ic_code:2130968596
+ drawable:ic_delete:2130968597
+ drawable:ic_device_audio:2130968598
+ drawable:ic_device_desktop:2130968599
+ drawable:ic_device_laptop:2130968600
+ drawable:ic_device_peripheral:2130968601
+ drawable:ic_device_phone:2130968602
+ drawable:ic_device_wearable:2130968603
+ drawable:ic_edit:2130968604
+ drawable:ic_keyboard:2130968605
+ drawable:ic_launcher_background:2130968606
+ drawable:ic_launcher_foreground:2130968607
+ drawable:ic_link_off:2130968609
+ drawable:ic_notification_keyboard:2130968610
+ drawable:ic_radio_unchecked:2130968611
+ drawable:ic_settings:2130968612
+ drawable:notification_action_background:2130968613
+ drawable:notification_bg:2130968614
+ drawable:notification_bg_low:2130968615
+ drawable:notification_bg_low_normal:2130968616
+ drawable:notification_bg_low_pressed:2130968617
+ drawable:notification_bg_normal:2130968618
+ drawable:notification_bg_normal_pressed:2130968619
+ drawable:notification_icon_background:2130968620
+ drawable:notification_oversize_large_icon_bg:2130968621
+ drawable:notification_template_icon_bg:2130968622
+ drawable:notification_template_icon_low_bg:2130968623
+ drawable:notification_tile_bg:2130968624
+ id:accessibility_action_clickable_span:2131034112
+ id:accessibility_custom_action_0:2131034113
+ id:accessibility_custom_action_1:2131034114
+ id:accessibility_custom_action_10:2131034115
+ id:accessibility_custom_action_11:2131034116
+ id:accessibility_custom_action_12:2131034117
+ id:accessibility_custom_action_13:2131034118
+ id:accessibility_custom_action_14:2131034119
+ id:accessibility_custom_action_15:2131034120
+ id:accessibility_custom_action_16:2131034121
+ id:accessibility_custom_action_17:2131034122
+ id:accessibility_custom_action_18:2131034123
+ id:accessibility_custom_action_19:2131034124
+ id:accessibility_custom_action_2:2131034125
+ id:accessibility_custom_action_20:2131034126
+ id:accessibility_custom_action_21:2131034127
+ id:accessibility_custom_action_22:2131034128
+ id:accessibility_custom_action_23:2131034129
+ id:accessibility_custom_action_24:2131034130
+ id:accessibility_custom_action_25:2131034131
+ id:accessibility_custom_action_26:2131034132
+ id:accessibility_custom_action_27:2131034133
+ id:accessibility_custom_action_28:2131034134
+ id:accessibility_custom_action_29:2131034135
+ id:accessibility_custom_action_3:2131034136
+ id:accessibility_custom_action_30:2131034137
+ id:accessibility_custom_action_31:2131034138
+ id:accessibility_custom_action_4:2131034139
+ id:accessibility_custom_action_5:2131034140
+ id:accessibility_custom_action_6:2131034141
+ id:accessibility_custom_action_7:2131034142
+ id:accessibility_custom_action_8:2131034143
+ id:accessibility_custom_action_9:2131034144
+ id:action_container:2131034145
+ id:action_divider:2131034146
+ id:action_image:2131034147
+ id:action_text:2131034148
+ id:actions:2131034149
+ id:androidx_compose_ui_view_compose_view_context:2131034154
+ id:androidx_compose_ui_view_composition_context:2131034155
+ id:androidx_window_activity_scope:2131034156
+ id:auto_clear_focus_behavior_tag:2131034158
+ id:compose_prefetch_scheduler:2131034162
+ id:compose_view_saveable_id_tag:2131034163
+ id:consume_window_insets_tag:2131034164
+ id:hide_graphics_layer_in_inspector_tag:2131034172
+ id:hide_in_inspector_tag:2131034174
+ id:icon:2131034175
+ id:icon_group:2131034176
+ id:inspection_slot_table_set:2131034178
+ id:is_pooling_container_tag:2131034179
+ id:line1:2131034182
+ id:line3:2131034183
+ id:notification_background:2131034188
+ id:notification_main_column:2131034189
+ id:notification_main_column_container:2131034190
+ id:parent_matrix:2131034191
+ id:pooling_container_listener_holder_tag:2131034192
+ id:report_drawn:2131034193
+ id:tag_accessibility_actions:2131034200
+ id:tag_accessibility_clickable_spans:2131034201
+ id:tag_compat_insets_dispatch:2131034204
+ id:tag_on_apply_window_listener:2131034205
+ id:tag_state_description:2131034209
+ id:tag_system_bar_state_monitor:2131034210
+ id:tag_window_insets_animation_callback:2131034214
+ id:text:2131034215
+ id:text2:2131034216
+ id:title:2131034218
+ id:view_tree_disjoint_parent:2131034228
+ id:view_tree_lifecycle_owner:2131034229
+ id:view_tree_navigation_event_dispatcher_owner:2131034230
+ id:view_tree_on_back_pressed_dispatcher_owner:2131034231
+ id:view_tree_saved_state_registry_owner:2131034232
+ id:view_tree_view_model_store_owner:2131034233
+ id:wrapped_composition_tag:2131034234
+ layout:ime_base_split_test_activity:2131165185
+ layout:ime_secondary_split_test_activity:2131165186
+ layout:notification_action:2131165187
+ layout:notification_action_tombstone:2131165188
+ layout:notification_template_custom_big:2131165189
+ layout:notification_template_icon_group:2131165190
+ layout:notification_template_part_chronometer:2131165191
+ layout:notification_template_part_time:2131165192
+ mipmap:ic_launcher:2131230720
+ mipmap:ic_launcher_round:2131230721
+ string:about_app_name:2131296256
+ string:about_description:2131296257
+ string:about_feature_devices:2131296258
+ string:about_feature_hid:2131296259
+ string:about_feature_progress:2131296260
+ string:about_feature_scripts:2131296261
+ string:about_feature_settings:2131296262
+ string:about_feature_typing:2131296263
+ string:about_features_title:2131296264
+ string:action_bluetooth_settings:2131296265
+ string:action_cancel:2131296266
+ string:action_delete:2131296267
+ string:action_discard:2131296268
+ string:action_disconnect:2131296269
+ string:action_grant_permissions:2131296270
+ string:action_keep_editing:2131296271
+ string:action_make_phone_visible:2131296272
+ string:action_open_app_settings:2131296273
+ string:action_pause:2131296274
+ string:action_reconnect:2131296275
+ string:action_reconnect_to:2131296276
+ string:action_reset_defaults:2131296277
+ string:action_restart:2131296278
+ string:action_resume:2131296279
+ string:action_retry:2131296280
+ string:action_save:2131296281
+ string:action_scan:2131296282
+ string:action_send_test:2131296283
+ string:action_start:2131296284
+ string:action_start_typing:2131296285
+ string:action_stop:2131296286
+ string:action_stop_scan:2131296287
+ string:action_switch:2131296288
+ string:add_device_connecting_status:2131296289
+ string:add_device_empty:2131296290
+ string:add_device_hint:2131296291
+ string:add_device_location_needed:2131296292
+ string:add_device_paired_label:2131296293
+ string:add_device_pairing_confirm_hint:2131296294
+ string:add_device_pairing_status:2131296295
+ string:add_device_title:2131296296
+ string:add_script_title:2131296297
+ string:androidx_compose_foundation_autofill:2131296298
+ string:androidx_compose_ui_autofill:2131296299
+ string:androidx_startup:2131296300
+ string:app_name:2131296301
+ string:app_subtitle:2131296302
+ string:app_title_header:2131296303
+ string:cd_add_script:2131296311
+ string:cd_app_logo:2131296312
+ string:cd_back:2131296313
+ string:cd_bluetooth_off:2131296314
+ string:cd_bluetooth_on:2131296315
+ string:cd_connection_status:2131296316
+ string:cd_delete_script:2131296317
+ string:cd_edit_script:2131296318
+ string:cd_permission_granted:2131296319
+ string:cd_permission_missing:2131296320
+ string:cd_remove_recent_device:2131296321
+ string:cd_settings:2131296322
+ string:connection_status_connected_to:2131296325
+ string:connection_status_connecting:2131296326
+ string:connection_status_connecting_to:2131296327
+ string:connection_status_not_connected:2131296328
+ string:connection_status_ready:2131296329
+ string:connection_status_retry_hint:2131296330
+ string:default_error_message:2131296331
+ string:default_popup_window_title:2131296332
+ string:device_type_audio:2131296333
+ string:device_type_computer:2131296334
+ string:device_type_desktop:2131296335
+ string:device_type_laptop:2131296336
+ string:device_type_peripheral:2131296337
+ string:device_type_phone:2131296338
+ string:device_type_unknown:2131296339
+ string:device_type_wearable:2131296340
+ string:dialog_delete_device_message:2131296341
+ string:dialog_delete_device_title:2131296342
+ string:dialog_delete_script_message:2131296343
+ string:dialog_delete_script_title:2131296344
+ string:dialog_discard_message:2131296345
+ string:dialog_discard_title:2131296346
+ string:dialog_switch_device_message:2131296347
+ string:dialog_switch_device_title:2131296348
+ string:edit_script_title:2131296350
+ string:hid_initialization_failed_description:2131296351
+ string:hid_initialization_failed_notification:2131296352
+ string:hid_initialization_failed_title:2131296353
+ string:hid_unsupported_description:2131296354
+ string:hid_unsupported_notification:2131296355
+ string:hid_unsupported_title:2131296356
+ string:home_add_device_subtitle:2131296357
+ string:home_add_device_title:2131296358
+ string:home_recent_devices_empty:2131296359
+ string:home_recent_devices_title:2131296360
+ string:home_scripts_loading:2131296361
+ string:home_scripts_subtitle:2131296362
+ string:home_scripts_title:2131296363
+ string:home_typing_session_subtitle_connected:2131296365
+ string:home_typing_session_subtitle_disconnected:2131296366
+ string:home_typing_session_title:2131296367
+ string:in_progress:2131296368
+ string:indeterminate:2131296369
+ string:m3c_dialog:2131296406
+ string:m3c_snackbar_pane_title:2131296414
+ string:not_selected:2131296437
+ string:notification_channel_name:2131296438
+ string:permission_bluetooth_advertise_rationale:2131296439
+ string:permission_bluetooth_advertise_title:2131296440
+ string:permission_bluetooth_connect_rationale:2131296441
+ string:permission_bluetooth_connect_title:2131296442
+ string:permission_bluetooth_scan_rationale:2131296443
+ string:permission_bluetooth_scan_title:2131296444
+ string:permission_notifications_rationale:2131296445
+ string:permission_notifications_title:2131296446
+ string:permission_status_granted:2131296447
+ string:permission_status_optional:2131296448
+ string:permission_status_required:2131296449
+ string:permissions_section_bluetooth:2131296450
+ string:permissions_section_notifications:2131296451
+ string:permissions_subtitle:2131296452
+ string:permissions_title:2131296453
+ string:preset_custom:2131296454
+ string:range_end:2131296455
+ string:range_start:2131296456
+ string:recent_status_connected:2131296457
+ string:recent_status_connecting:2131296458
+ string:recent_status_tap_to_connect:2131296459
+ string:script_char_count:2131296460
+ string:script_content_label:2131296461
+ string:script_content_placeholder:2131296462
+ string:script_limit_reached:2131296463
+ string:script_paste_truncated:2131296464
+ string:script_title_label:2131296465
+ string:script_title_placeholder:2131296466
+ string:script_title_required_error:2131296467
+ string:script_unsupported_warning:2131296468
+ string:scripts_empty:2131296469
+ string:scripts_selected_badge:2131296470
+ string:scripts_title:2131296471
+ string:selected:2131296472
+ string:setting_burst_variation:2131296473
+ string:setting_correction_pause:2131296474
+ string:setting_punctuation_multiplier:2131296475
+ string:setting_speed_wpm:2131296476
+ string:setting_thinking_pause_prob:2131296477
+ string:setting_timing_jitter:2131296478
+ string:setting_typo_rate:2131296479
+ string:setting_word_boundary_delay:2131296480
+ string:settings_about_section:2131296481
+ string:settings_about_subtitle:2131296482
+ string:settings_keyboard_layout_label:2131296483
+ string:settings_keyboard_layout_value:2131296484
+ string:settings_privacy_body:2131296485
+ string:settings_privacy_section:2131296486
+ string:settings_privacy_subtitle:2131296487
+ string:settings_theme_section:2131296488
+ string:settings_title:2131296489
+ string:settings_typing_section:2131296490
+ string:settings_version:2131296491
+ string:state_empty:2131296493
+ string:state_off:2131296494
+ string:state_on:2131296495
+ string:status_bluetooth_off:2131296497
+ string:status_connected:2131296498
+ string:status_connecting:2131296499
+ string:status_disconnecting:2131296500
+ string:status_pairing:2131296501
+ string:status_preparing:2131296502
+ string:status_ready:2131296503
+ string:switch_role:2131296504
+ string:tab:2131296505
+ string:template_percent:2131296506
+ string:theme_dark:2131296507
+ string:theme_light:2131296508
+ string:theme_system:2131296509
+ string:typing_different_device_restart_only:2131296512
+ string:typing_local_acceptance_note:2131296513
+ string:typing_progress:2131296514
+ string:typing_resume_warning:2131296515
+ string:typing_session_device_label:2131296516
+ string:typing_session_missing_both:2131296517
+ string:typing_session_missing_device:2131296518
+ string:typing_session_missing_script:2131296519
+ string:typing_session_script_label:2131296520
+ string:typing_session_title:2131296521
+ string:typing_status_completed:2131296522
+ string:typing_status_paused:2131296523
+ string:typing_status_paused_link_lost:2131296524
+ string:typing_status_starting:2131296525
+ string:typing_status_stopped:2131296526
+ string:typing_status_typing:2131296527
+ style:DialogWindowTheme:2131361792
+ style:FloatingDialogWindowTheme:2131361795
+ style:TextAppearance_Compat_Notification:2131361796
+ style:TextAppearance_Compat_Notification_Info:2131361797
+ style:TextAppearance_Compat_Notification_Line2:2131361798
+ style:TextAppearance_Compat_Notification_Time:2131361799
+ style:TextAppearance_Compat_Notification_Title:2131361800
+ style:Theme_AutoTypeX1:2131361801
+Unused resources are: 
+ color:call_notification_answer_color:2130837506
+ color:call_notification_decline_color:2130837507
+ dimen:compat_notification_large_icon_max_height:2130903045
+ dimen:compat_notification_large_icon_max_width:2130903046
+ drawable:ic_call_answer:2130968589
+ drawable:ic_call_answer_low:2130968590
+ drawable:ic_call_answer_video:2130968591
+ drawable:ic_call_answer_video_low:2130968592
+ drawable:ic_call_decline:2130968593
+ drawable:ic_call_decline_low:2130968594
+ id:adjacent:2131034150
+ id:always:2131034151
+ id:alwaysAllow:2131034152
+ id:alwaysDisallow:2131034153
+ id:async:2131034157
+ id:blocking:2131034159
+ id:bottomToTop:2131034160
+ id:chronometer:2131034161
+ id:dialog_button:2131034165
+ id:draggable:2131034166
+ id:edit_text_id:2131034167
+ id:fixed:2131034168
+ id:forever:2131034169
+ id:ghost_view:2131034170
+ id:ghost_view_holder:2131034171
+ id:hide_ime_id:2131034173
+ id:info:2131034177
+ id:italic:2131034180
+ id:jumpCut:2131034181
+ id:locale:2131034184
+ id:ltr:2131034185
+ id:never:2131034186
+ id:normal:2131034187
+ id:right_icon:2131034194
+ id:right_side:2131034195
+ id:rtl:2131034196
+ id:save_non_transition_alpha:2131034197
+ id:save_overlay_view:2131034198
+ id:systemDefault:2131034199
+ id:tag_accessibility_heading:2131034202
+ id:tag_accessibility_pane_title:2131034203
+ id:tag_on_receive_content_listener:2131034206
+ id:tag_on_receive_content_mime_types:2131034207
+ id:tag_screen_reader_focusable:2131034208
+ id:tag_transition_group:2131034211
+ id:tag_unhandled_key_event_manager:2131034212
+ id:tag_unhandled_key_listeners:2131034213
+ id:time:2131034217
+ id:topToBottom:2131034219
+ id:transition_clip:2131034220
+ id:transition_current_scene:2131034221
+ id:transition_image_transform:2131034222
+ id:transition_layout_save:2131034223
+ id:transition_pause_alpha:2131034224
+ id:transition_position:2131034225
+ id:transition_scene_layoutid_cache:2131034226
+ id:transition_transform:2131034227
+ integer:m3c_window_layout_in_display_cutout_mode:2131099648
+ integer:status_bar_notification_info_maxnum:2131099649
+ layout:custom_dialog:2131165184
+ string:call_notification_answer_action:2131296304
+ string:call_notification_answer_video_action:2131296305
+ string:call_notification_decline_action:2131296306
+ string:call_notification_hang_up_action:2131296307
+ string:call_notification_incoming_text:2131296308
+ string:call_notification_ongoing_text:2131296309
+ string:call_notification_screening_text:2131296310
+ string:close_drawer:2131296323
+ string:close_sheet:2131296324
+ string:dropdown_menu:2131296349
+ string:home_test_sent:2131296364
+ string:m3c_bottom_sheet_collapse_description:2131296370
+ string:m3c_bottom_sheet_dismiss_description:2131296371
+ string:m3c_bottom_sheet_drag_handle_description:2131296372
+ string:m3c_bottom_sheet_expand_description:2131296373
+ string:m3c_bottom_sheet_pane_title:2131296374
+ string:m3c_date_input_headline:2131296375
+ string:m3c_date_input_headline_description:2131296376
+ string:m3c_date_input_invalid_for_pattern:2131296377
+ string:m3c_date_input_invalid_not_allowed:2131296378
+ string:m3c_date_input_invalid_year_range:2131296379
+ string:m3c_date_input_label:2131296380
+ string:m3c_date_input_no_input_description:2131296381
+ string:m3c_date_input_title:2131296382
+ string:m3c_date_picker_headline:2131296383
+ string:m3c_date_picker_headline_description:2131296384
+ string:m3c_date_picker_navigate_to_year_description:2131296385
+ string:m3c_date_picker_no_selection_description:2131296386
+ string:m3c_date_picker_scroll_to_earlier_years:2131296387
+ string:m3c_date_picker_scroll_to_later_years:2131296388
+ string:m3c_date_picker_switch_to_calendar_mode:2131296389
+ string:m3c_date_picker_switch_to_day_selection:2131296390
+ string:m3c_date_picker_switch_to_input_mode:2131296391
+ string:m3c_date_picker_switch_to_next_month:2131296392
+ string:m3c_date_picker_switch_to_previous_month:2131296393
+ string:m3c_date_picker_switch_to_year_selection:2131296394
+ string:m3c_date_picker_title:2131296395
+ string:m3c_date_picker_today_description:2131296396
+ string:m3c_date_picker_year_picker_pane_title:2131296397
+ string:m3c_date_range_input_invalid_range_input:2131296398
+ string:m3c_date_range_input_title:2131296399
+ string:m3c_date_range_picker_day_in_range:2131296400
+ string:m3c_date_range_picker_end_headline:2131296401
+ string:m3c_date_range_picker_scroll_to_next_month:2131296402
+ string:m3c_date_range_picker_scroll_to_previous_month:2131296403
+ string:m3c_date_range_picker_start_headline:2131296404
+ string:m3c_date_range_picker_title:2131296405
+ string:m3c_dropdown_menu_collapsed:2131296407
+ string:m3c_dropdown_menu_expanded:2131296408
+ string:m3c_dropdown_menu_toggle:2131296409
+ string:m3c_floating_toolbar_collapse:2131296410
+ string:m3c_floating_toolbar_expand:2131296411
+ string:m3c_search_bar_search:2131296412
+ string:m3c_snackbar_dismiss:2131296413
+ string:m3c_suggestions_available:2131296415
+ string:m3c_time_input_dialog_title:2131296416
+ string:m3c_time_picker_am:2131296417
+ string:m3c_time_picker_dialog_title:2131296418
+ string:m3c_time_picker_hour:2131296419
+ string:m3c_time_picker_hour_24h_suffix:2131296420
+ string:m3c_time_picker_hour_selection:2131296421
+ string:m3c_time_picker_hour_suffix:2131296422
+ string:m3c_time_picker_hour_text_field:2131296423
+ string:m3c_time_picker_minute:2131296424
+ string:m3c_time_picker_minute_selection:2131296425
+ string:m3c_time_picker_minute_suffix:2131296426
+ string:m3c_time_picker_minute_text_field:2131296427
+ string:m3c_time_picker_period_toggle_description:2131296428
+ string:m3c_time_picker_pm:2131296429
+ string:m3c_time_picker_toggle_keyboard:2131296430
+ string:m3c_time_picker_toggle_touch:2131296431
+ string:m3c_tooltip_long_press_label:2131296432
+ string:m3c_tooltip_pane_description:2131296433
+ string:m3c_wide_navigation_rail_close_rail:2131296434
+ string:m3c_wide_navigation_rail_pane_title:2131296435
+ string:navigation_menu:2131296436
+ string:snackbar_pane_title:2131296492
+ string:status_bar_notification_info_overflow:2131296496
+ string:tooltip_description:2131296510
+ string:tooltip_label:2131296511
+ style:EdgeToEdgeFloatingDialogTheme:2131361793
+ style:EdgeToEdgeFloatingDialogWindowTheme:2131361794

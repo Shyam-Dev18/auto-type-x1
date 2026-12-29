@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.shyam.autotypex1.app-mergeReleaseResources-37:/values-v31/values-v31.xml",
+            "map": [
+                {
+                    "source": "/home/shyam/AndroidStudioProjects/auto-type-x1/app/src/main/res/values-v31/themes.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "278"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "317"
+                    }
+                }
+            ]
+        }
+    ]
+}

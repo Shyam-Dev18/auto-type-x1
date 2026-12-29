@@ -1,0 +1,250 @@
+[
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/layout_notification_template_part_time.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/layout/notification_template_part_time.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-mdpi-v4_notification_bg_low_normal.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-mdpi-v4/notification_bg_low_normal.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/layout_ime_secondary_split_test_activity.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/layout/ime_secondary_split_test_activity.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-xhdpi-v4_notification_bg_low_normal.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-xhdpi-v4/notification_bg_low_normal.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_device_audio.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_device_audio.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-mdpi-v4_notification_bg_low_pressed.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-mdpi-v4/notification_bg_low_pressed.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_call_answer.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/ic_call_answer.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_check_circle.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_notification_icon_background.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/notification_icon_background.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_bluetooth_off.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_bluetooth_off.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_call_answer_video.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/ic_call_answer_video.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-hdpi-v4_notification_bg_low_pressed.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-hdpi-v4/notification_bg_low_pressed.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-hdpi-v4_notification_bg_normal_pressed.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-hdpi-v4/notification_bg_normal_pressed.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/color_vector_tint_theme_color.xml.flat",
+        "source": "com.shyam.autotypex1.app-ui-28:/color/vector_tint_theme_color.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_device_phone.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_device_phone.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-xhdpi-v4_notification_bg_normal_pressed.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-mdpi-v4_notification_bg_normal.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-mdpi-v4/notification_bg_normal.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_settings.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/layout-v21_notification_template_icon_group.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/layout-v21/notification_template_icon_group.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_device_wearable.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_device_wearable.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-xhdpi-v4_notify_panel_notification_icon_bg.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-hdpi-v4_notification_bg_normal.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-hdpi-v4/notification_bg_normal.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_device_desktop.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_device_desktop.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/layout-v21_notification_template_custom_big.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/layout-v21/notification_template_custom_big.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-hdpi-v4_notification_bg_low_normal.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-hdpi-v4/notification_bg_low_normal.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-hdpi-v4_notification_oversize_large_icon_bg.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-hdpi-v4/notification_oversize_large_icon_bg.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-mdpi-v4_notify_panel_notification_icon_bg.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-mdpi-v4/notify_panel_notification_icon_bg.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-xhdpi-v4_notification_bg_normal.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-xhdpi-v4/notification_bg_normal.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_call_decline.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/ic_call_decline.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_code.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_code.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_keyboard.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_keyboard.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_delete.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-hdpi-v4_notify_panel_notification_icon_bg.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-hdpi-v4/notify_panel_notification_icon_bg.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_notification_tile_bg.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/notification_tile_bg.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/layout_notification_template_part_chronometer.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/layout/notification_template_part_chronometer.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-v21_notification_action_background.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-v21/notification_action_background.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/layout-v21_notification_action.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/layout-v21/notification_action.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_bluetooth.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_bluetooth.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_call_decline_low.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/ic_call_decline_low.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_call_answer_video_low.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/ic_call_answer_video_low.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_link_off.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_link_off.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-xhdpi-v4_notification_bg_low_pressed.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-xhdpi-v4/notification_bg_low_pressed.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_add.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable-mdpi-v4_notification_bg_normal_pressed.9.png.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable-mdpi-v4/notification_bg_normal_pressed.9.png"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_radio_unchecked.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_radio_unchecked.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_device_laptop.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_device_laptop.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/color_vector_tint_color.xml.flat",
+        "source": "com.shyam.autotypex1.app-ui-28:/color/vector_tint_color.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_notification_bg_low.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/notification_bg_low.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_call_answer_low.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/ic_call_answer_low.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_device_peripheral.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_device_peripheral.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/layout_ime_base_split_test_activity.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/layout/ime_base_split_test_activity.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_edit.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/layout_custom_dialog.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/layout/custom_dialog.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_ic_notification_keyboard.xml.flat",
+        "source": "com.shyam.autotypex1.app-main-41:/drawable/ic_notification_keyboard.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/drawable_notification_bg.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/drawable/notification_bg.xml"
+    },
+    {
+        "merged": "com.shyam.autotypex1.app-release-40:/layout-v21_notification_action_tombstone.xml.flat",
+        "source": "com.shyam.autotypex1.app-core-1.17.0-18:/layout-v21/notification_action_tombstone.xml"
+    }
+]
